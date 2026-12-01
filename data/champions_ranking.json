@@ -738,7 +738,7 @@
       "types": [
        "フェアリー"
       ],
-      "rate": 22.8,
+      "rate": 22.9,
       "default": false
      },
      {
@@ -748,7 +748,7 @@
        "フェアリー",
        "ひこう"
       ],
-      "rate": 77.2,
+      "rate": 77.1,
       "default": true
      }
     ]
@@ -1697,24 +1697,6 @@
    },
    {
     "rank": 40,
-    "id": "delphox",
-    "en": "Delphox",
-    "name": "マフォクシー",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "ほのお",
-       "エスパー"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 41,
     "id": "arcaninehisui",
     "en": "Arcanine-Hisui",
     "name": "ヒスイウインディ",
@@ -1725,6 +1707,24 @@
       "types": [
        "ほのお",
        "いわ"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 41,
+    "id": "delphox",
+    "en": "Delphox",
+    "name": "マフォクシー",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "ほのお",
+       "エスパー"
       ],
       "rate": null,
       "default": true
@@ -1876,27 +1876,18 @@
    },
    {
     "rank": 50,
-    "id": "absol",
-    "en": "Absol",
-    "name": "アブソル",
+    "id": "talonflame",
+    "en": "Talonflame",
+    "name": "ファイアロー",
     "forms": [
      {
       "key": "base",
-      "label": "通常",
+      "label": null,
       "types": [
-       "あく"
+       "ほのお",
+       "ひこう"
       ],
-      "rate": 2.2,
-      "default": false
-     },
-     {
-      "key": "megaz",
-      "label": "メガZ",
-      "types": [
-       "あく",
-       "ゴースト"
-      ],
-      "rate": 97.8,
+      "rate": null,
       "default": true
      }
     ]
