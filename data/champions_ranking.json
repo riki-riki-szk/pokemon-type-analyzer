@@ -1,6 +1,6 @@
 {
  "season": "M7",
- "dataDate": "27/11/2026",
+ "dataDate": "01/12/2026",
  "source": {
   "ranking": "https://championsbattledata.com/",
   "names": "https://pokeapi.co/"
@@ -21,7 +21,7 @@
        "ドラゴン",
        "じめん"
       ],
-      "rate": 67.8,
+      "rate": 68.1,
       "default": true
      },
      {
@@ -30,7 +30,7 @@
       "types": [
        "ドラゴン"
       ],
-      "rate": 32.2,
+      "rate": 31.9,
       "default": false
      }
     ]
@@ -72,6 +72,34 @@
    },
    {
     "rank": 4,
+    "id": "golisopod",
+    "en": "Golisopod",
+    "name": "グソクムシャ",
+    "forms": [
+     {
+      "key": "base",
+      "label": "通常",
+      "types": [
+       "むし",
+       "みず"
+      ],
+      "rate": 2.1,
+      "default": false
+     },
+     {
+      "key": "mega",
+      "label": "メガ",
+      "types": [
+       "むし",
+       "はがね"
+      ],
+      "rate": 97.9,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 5,
     "id": "archaludon",
     "en": "Archaludon",
     "name": "ブリジュラス",
@@ -89,7 +117,7 @@
     ]
    },
    {
-    "rank": 5,
+    "rank": 6,
     "id": "mimikyu",
     "en": "Mimikyu",
     "name": "ミミッキュ",
@@ -102,34 +130,6 @@
        "フェアリー"
       ],
       "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 6,
-    "id": "golisopod",
-    "en": "Golisopod",
-    "name": "グソクムシャ",
-    "forms": [
-     {
-      "key": "base",
-      "label": "通常",
-      "types": [
-       "むし",
-       "みず"
-      ],
-      "rate": 2.0,
-      "default": false
-     },
-     {
-      "key": "mega",
-      "label": "メガ",
-      "types": [
-       "むし",
-       "はがね"
-      ],
-      "rate": 98.0,
       "default": true
      }
     ]
@@ -165,7 +165,7 @@
        "ほのお",
        "ひこう"
       ],
-      "rate": 70.6,
+      "rate": 70.7,
       "default": true
      },
      {
@@ -175,31 +175,13 @@
        "ほのお",
        "ドラゴン"
       ],
-      "rate": 29.4,
+      "rate": 29.3,
       "default": false
      }
     ]
    },
    {
     "rank": 9,
-    "id": "basculegion",
-    "en": "Basculegion",
-    "name": "イダイトウ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "みず",
-       "ゴースト"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 10,
     "id": "salamence",
     "en": "Salamence",
     "name": "ボーマンダ",
@@ -210,6 +192,24 @@
       "types": [
        "ドラゴン",
        "ひこう"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 10,
+    "id": "basculegion",
+    "en": "Basculegion",
+    "name": "イダイトウ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "みず",
+       "ゴースト"
       ],
       "rate": null,
       "default": true
@@ -354,7 +354,7 @@
        "みず",
        "ひこう"
       ],
-      "rate": 49.4,
+      "rate": 49.7,
       "default": false
      },
      {
@@ -364,7 +364,7 @@
        "みず",
        "あく"
       ],
-      "rate": 50.6,
+      "rate": 50.3,
       "default": true
      }
     ]
@@ -602,24 +602,6 @@
    },
    {
     "rank": 32,
-    "id": "swampert",
-    "en": "Swampert",
-    "name": "ラグラージ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "みず",
-       "じめん"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 33,
     "id": "ninetalesalola",
     "en": "Ninetales-Alola",
     "name": "アローラキュウコン",
@@ -630,6 +612,24 @@
       "types": [
        "こおり",
        "フェアリー"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 33,
+    "id": "swampert",
+    "en": "Swampert",
+    "name": "ラグラージ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "みず",
+       "じめん"
       ],
       "rate": null,
       "default": true
@@ -738,7 +738,7 @@
       "types": [
        "フェアリー"
       ],
-      "rate": 22.3,
+      "rate": 22.8,
       "default": false
      },
      {
@@ -748,7 +748,7 @@
        "フェアリー",
        "ひこう"
       ],
-      "rate": 77.7,
+      "rate": 77.2,
       "default": true
      }
     ]
@@ -766,7 +766,7 @@
        "ノーマル",
        "ひこう"
       ],
-      "rate": 10.6,
+      "rate": 10.9,
       "default": false
      },
      {
@@ -776,7 +776,7 @@
        "かくとう",
        "ひこう"
       ],
-      "rate": 89.4,
+      "rate": 89.1,
       "default": true
      }
     ]
@@ -836,6 +836,24 @@
    },
    {
     "rank": 44,
+    "id": "scizor",
+    "en": "Scizor",
+    "name": "ハッサム",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "むし",
+       "はがね"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 45,
     "id": "starmie",
     "en": "Starmie",
     "name": "スターミー",
@@ -853,7 +871,7 @@
     ]
    },
    {
-    "rank": 45,
+    "rank": 46,
     "id": "samurotthisui",
     "en": "Samurott-Hisui",
     "name": "ヒスイダイケンキ",
@@ -864,24 +882,6 @@
       "types": [
        "みず",
        "あく"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 46,
-    "id": "scizor",
-    "en": "Scizor",
-    "name": "ハッサム",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "むし",
-       "はがね"
       ],
       "rate": null,
       "default": true
@@ -1072,7 +1072,7 @@
        "ほのお",
        "ひこう"
       ],
-      "rate": 95.0,
+      "rate": 94.9,
       "default": true
      },
      {
@@ -1082,7 +1082,7 @@
        "ほのお",
        "ドラゴン"
       ],
-      "rate": 5.0,
+      "rate": 5.1,
       "default": false
      }
     ]
@@ -1124,6 +1124,24 @@
    },
    {
     "rank": 9,
+    "id": "archaludon",
+    "en": "Archaludon",
+    "name": "ブリジュラス",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "はがね",
+       "ドラゴン"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 10,
     "id": "whimsicott",
     "en": "Whimsicott",
     "name": "エルフーン",
@@ -1141,7 +1159,7 @@
     ]
    },
    {
-    "rank": 10,
+    "rank": 11,
     "id": "basculegion",
     "en": "Basculegion",
     "name": "イダイトウ",
@@ -1152,24 +1170,6 @@
       "types": [
        "みず",
        "ゴースト"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 11,
-    "id": "archaludon",
-    "en": "Archaludon",
-    "name": "ブリジュラス",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "はがね",
-       "ドラゴン"
       ],
       "rate": null,
       "default": true
@@ -1207,7 +1207,7 @@
        "ノーマル",
        "ひこう"
       ],
-      "rate": 6.4,
+      "rate": 6.5,
       "default": false
      },
      {
@@ -1217,7 +1217,7 @@
        "かくとう",
        "ひこう"
       ],
-      "rate": 93.6,
+      "rate": 93.5,
       "default": true
      }
     ]
@@ -1342,7 +1342,7 @@
        "むし",
        "みず"
       ],
-      "rate": 2.4,
+      "rate": 2.5,
       "default": false
      },
      {
@@ -1352,7 +1352,7 @@
        "むし",
        "はがね"
       ],
-      "rate": 97.6,
+      "rate": 97.5,
       "default": true
      }
     ]
@@ -1483,16 +1483,16 @@
    },
    {
     "rank": 28,
-    "id": "indeedee",
-    "en": "Indeedee",
-    "name": "イエッサン",
+    "id": "swampert",
+    "en": "Swampert",
+    "name": "ラグラージ",
     "forms": [
      {
       "key": "base",
       "label": null,
       "types": [
-       "エスパー",
-       "ノーマル"
+       "みず",
+       "じめん"
       ],
       "rate": null,
       "default": true
@@ -1519,16 +1519,16 @@
    },
    {
     "rank": 30,
-    "id": "swampert",
-    "en": "Swampert",
-    "name": "ラグラージ",
+    "id": "indeedee",
+    "en": "Indeedee",
+    "name": "イエッサン",
     "forms": [
      {
       "key": "base",
       "label": null,
       "types": [
-       "みず",
-       "じめん"
+       "エスパー",
+       "ノーマル"
       ],
       "rate": null,
       "default": true
@@ -1537,24 +1537,6 @@
    },
    {
     "rank": 31,
-    "id": "dragonite",
-    "en": "Dragonite",
-    "name": "カイリュー",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "ドラゴン",
-       "ひこう"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 32,
     "id": "gengar",
     "en": "Gengar",
     "name": "ゲンガー",
@@ -1565,6 +1547,24 @@
       "types": [
        "ゴースト",
        "どく"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 32,
+    "id": "dragonite",
+    "en": "Dragonite",
+    "name": "カイリュー",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "ドラゴン",
+       "ひこう"
       ],
       "rate": null,
       "default": true
@@ -1644,6 +1644,23 @@
    },
    {
     "rank": 37,
+    "id": "politoed",
+    "en": "Politoed",
+    "name": "ニョロトノ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "みず"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 38,
     "id": "glimmora",
     "en": "Glimmora",
     "name": "キラフロル",
@@ -1661,33 +1678,16 @@
     ]
    },
    {
-    "rank": 38,
-    "id": "politoed",
-    "en": "Politoed",
-    "name": "ニョロトノ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "みず"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
     "rank": 39,
-    "id": "basculegionf",
-    "en": "Basculegion-F",
-    "name": "イダイトウ♀",
+    "id": "sableye",
+    "en": "Sableye",
+    "name": "ヤミラミ",
     "forms": [
      {
       "key": "base",
       "label": null,
       "types": [
-       "みず",
+       "あく",
        "ゴースト"
       ],
       "rate": null,
@@ -1715,24 +1715,6 @@
    },
    {
     "rank": 41,
-    "id": "sableye",
-    "en": "Sableye",
-    "name": "ヤミラミ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "あく",
-       "ゴースト"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 42,
     "id": "arcaninehisui",
     "en": "Arcanine-Hisui",
     "name": "ヒスイウインディ",
@@ -1743,6 +1725,24 @@
       "types": [
        "ほのお",
        "いわ"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 42,
+    "id": "basculegionf",
+    "en": "Basculegion-F",
+    "name": "イダイトウ♀",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "みず",
+       "ゴースト"
       ],
       "rate": null,
       "default": true
@@ -1787,24 +1787,6 @@
    },
    {
     "rank": 45,
-    "id": "kommoo",
-    "en": "Kommo-o",
-    "name": "ジャラランガ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "ドラゴン",
-       "かくとう"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 46,
     "id": "annihilape",
     "en": "Annihilape",
     "name": "コノヨザル",
@@ -1815,6 +1797,24 @@
       "types": [
        "かくとう",
        "ゴースト"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 46,
+    "id": "kommoo",
+    "en": "Kommo-o",
+    "name": "ジャラランガ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "ドラゴン",
+       "かくとう"
       ],
       "rate": null,
       "default": true
@@ -1886,7 +1886,7 @@
       "types": [
        "あく"
       ],
-      "rate": 1.9,
+      "rate": 2.2,
       "default": false
      },
      {
@@ -1896,7 +1896,7 @@
        "あく",
        "ゴースト"
       ],
-      "rate": 98.1,
+      "rate": 97.8,
       "default": true
      }
     ]
