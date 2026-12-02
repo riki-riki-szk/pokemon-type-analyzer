@@ -738,7 +738,7 @@
       "types": [
        "フェアリー"
       ],
-      "rate": 22.9,
+      "rate": 23.0,
       "default": false
      },
      {
@@ -748,7 +748,7 @@
        "フェアリー",
        "ひこう"
       ],
-      "rate": 77.1,
+      "rate": 77.0,
       "default": true
      }
     ]
@@ -1207,7 +1207,7 @@
        "ノーマル",
        "ひこう"
       ],
-      "rate": 6.5,
+      "rate": 6.6,
       "default": false
      },
      {
@@ -1217,7 +1217,7 @@
        "かくとう",
        "ひこう"
       ],
-      "rate": 93.5,
+      "rate": 93.4,
       "default": true
      }
     ]
@@ -1555,24 +1555,6 @@
    },
    {
     "rank": 32,
-    "id": "dragonite",
-    "en": "Dragonite",
-    "name": "カイリュー",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "ドラゴン",
-       "ひこう"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 33,
     "id": "froslass",
     "en": "Froslass",
     "name": "ユキメノコ",
@@ -1583,6 +1565,24 @@
       "types": [
        "こおり",
        "ゴースト"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 33,
+    "id": "dragonite",
+    "en": "Dragonite",
+    "name": "カイリュー",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "ドラゴン",
+       "ひこう"
       ],
       "rate": null,
       "default": true
@@ -1769,24 +1769,6 @@
    },
    {
     "rank": 44,
-    "id": "aerodactyl",
-    "en": "Aerodactyl",
-    "name": "プテラ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "いわ",
-       "ひこう"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 45,
     "id": "annihilape",
     "en": "Annihilape",
     "name": "コノヨザル",
@@ -1797,6 +1779,24 @@
       "types": [
        "かくとう",
        "ゴースト"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 45,
+    "id": "aerodactyl",
+    "en": "Aerodactyl",
+    "name": "プテラ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "いわ",
+       "ひこう"
       ],
       "rate": null,
       "default": true
