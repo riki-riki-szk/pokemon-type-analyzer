@@ -39,7 +39,7 @@
        "むし",
        "みず"
       ],
-      "rate": 0.6,
+      "rate": 0.8,
       "default": false
      },
      {
@@ -49,7 +49,7 @@
        "むし",
        "はがね"
       ],
-      "rate": 99.4,
+      "rate": 99.2,
       "default": true
      }
     ]
@@ -67,7 +67,7 @@
        "ドラゴン",
        "じめん"
       ],
-      "rate": 65.1,
+      "rate": 64.9,
       "default": true
      },
      {
@@ -76,7 +76,7 @@
       "types": [
        "ドラゴン"
       ],
-      "rate": 34.9,
+      "rate": 35.1,
       "default": false
      }
     ]
@@ -189,24 +189,6 @@
    },
    {
     "rank": 10,
-    "id": "mimikyu",
-    "en": "Mimikyu",
-    "name": "ミミッキュ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "ゴースト",
-       "フェアリー"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 11,
     "id": "meowscarada",
     "en": "Meowscarada",
     "name": "マスカーニャ",
@@ -217,6 +199,24 @@
       "types": [
        "くさ",
        "あく"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 11,
+    "id": "mimikyu",
+    "en": "Mimikyu",
+    "name": "ミミッキュ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "ゴースト",
+       "フェアリー"
       ],
       "rate": null,
       "default": true
@@ -297,69 +297,6 @@
    },
    {
     "rank": 16,
-    "id": "regieleki",
-    "en": "Regieleki",
-    "name": "レジエレキ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "でんき"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 17,
-    "id": "lucario",
-    "en": "Lucario",
-    "name": "ルカリオ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "かくとう",
-       "はがね"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 18,
-    "id": "charizard",
-    "en": "Charizard",
-    "name": "リザードン",
-    "forms": [
-     {
-      "key": "base",
-      "label": "通常",
-      "types": [
-       "ほのお",
-       "ひこう"
-      ],
-      "rate": 63.4,
-      "default": true
-     },
-     {
-      "key": "megax",
-      "label": "メガX",
-      "types": [
-       "ほのお",
-       "ドラゴン"
-      ],
-      "rate": 36.6,
-      "default": false
-     }
-    ]
-   },
-   {
-    "rank": 19,
     "id": "corviknight",
     "en": "Corviknight",
     "name": "アーマーガア",
@@ -377,7 +314,98 @@
     ]
    },
    {
+    "rank": 17,
+    "id": "charizard",
+    "en": "Charizard",
+    "name": "リザードン",
+    "forms": [
+     {
+      "key": "base",
+      "label": "通常",
+      "types": [
+       "ほのお",
+       "ひこう"
+      ],
+      "rate": 63.9,
+      "default": true
+     },
+     {
+      "key": "megax",
+      "label": "メガX",
+      "types": [
+       "ほのお",
+       "ドラゴン"
+      ],
+      "rate": 36.1,
+      "default": false
+     }
+    ]
+   },
+   {
+    "rank": 18,
+    "id": "regieleki",
+    "en": "Regieleki",
+    "name": "レジエレキ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "でんき"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 19,
+    "id": "lucario",
+    "en": "Lucario",
+    "name": "ルカリオ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "かくとう",
+       "はがね"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
     "rank": 20,
+    "id": "gyarados",
+    "en": "Gyarados",
+    "name": "ギャラドス",
+    "forms": [
+     {
+      "key": "base",
+      "label": "通常",
+      "types": [
+       "みず",
+       "ひこう"
+      ],
+      "rate": 52.5,
+      "default": true
+     },
+     {
+      "key": "mega",
+      "label": "メガ",
+      "types": [
+       "みず",
+       "あく"
+      ],
+      "rate": 47.5,
+      "default": false
+     }
+    ]
+   },
+   {
+    "rank": 21,
     "id": "greninjabond",
     "en": "Greninja-Bond",
     "name": "ゲッコウガ(Bond)",
@@ -395,7 +423,7 @@
     ]
    },
    {
-    "rank": 21,
+    "rank": 22,
     "id": "dondozo",
     "en": "Dondozo",
     "name": "ヘイラッシャ",
@@ -412,71 +440,7 @@
     ]
    },
    {
-    "rank": 22,
-    "id": "gyarados",
-    "en": "Gyarados",
-    "name": "ギャラドス",
-    "forms": [
-     {
-      "key": "base",
-      "label": "通常",
-      "types": [
-       "みず",
-       "ひこう"
-      ],
-      "rate": 52.4,
-      "default": true
-     },
-     {
-      "key": "mega",
-      "label": "メガ",
-      "types": [
-       "みず",
-       "あく"
-      ],
-      "rate": 47.6,
-      "default": false
-     }
-    ]
-   },
-   {
     "rank": 23,
-    "id": "metagross",
-    "en": "Metagross",
-    "name": "メタグロス",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "はがね",
-       "エスパー"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 24,
-    "id": "baxcalibur",
-    "en": "Baxcalibur",
-    "name": "セグレイブ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "ドラゴン",
-       "こおり"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 25,
     "id": "gholdengo",
     "en": "Gholdengo",
     "name": "サーフゴー",
@@ -494,7 +458,7 @@
     ]
    },
    {
-    "rank": 26,
+    "rank": 24,
     "id": "zangoose",
     "en": "Zangoose",
     "name": "ザングース",
@@ -504,6 +468,42 @@
       "label": null,
       "types": [
        "ノーマル"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 25,
+    "id": "baxcalibur",
+    "en": "Baxcalibur",
+    "name": "セグレイブ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "ドラゴン",
+       "こおり"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 26,
+    "id": "metagross",
+    "en": "Metagross",
+    "name": "メタグロス",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "はがね",
+       "エスパー"
       ],
       "rate": null,
       "default": true
@@ -619,24 +619,6 @@
    },
    {
     "rank": 33,
-    "id": "scizor",
-    "en": "Scizor",
-    "name": "ハッサム",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "むし",
-       "はがね"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 34,
     "id": "mawile",
     "en": "Mawile",
     "name": "クチート",
@@ -647,6 +629,24 @@
       "types": [
        "はがね",
        "フェアリー"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 34,
+    "id": "scizor",
+    "en": "Scizor",
+    "name": "ハッサム",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "むし",
+       "はがね"
       ],
       "rate": null,
       "default": true
@@ -673,18 +673,27 @@
    },
    {
     "rank": 36,
-    "id": "kingambit",
-    "en": "Kingambit",
-    "name": "ドドゲザン",
+    "id": "meganium",
+    "en": "Meganium",
+    "name": "メガニウム",
     "forms": [
      {
       "key": "base",
-      "label": null,
+      "label": "通常",
       "types": [
-       "あく",
-       "はがね"
+       "くさ"
       ],
-      "rate": null,
+      "rate": 0.0,
+      "default": false
+     },
+     {
+      "key": "mega",
+      "label": "メガ",
+      "types": [
+       "くさ",
+       "フェアリー"
+      ],
+      "rate": 100.0,
       "default": true
      }
     ]
@@ -709,6 +718,24 @@
    },
    {
     "rank": 38,
+    "id": "kingambit",
+    "en": "Kingambit",
+    "name": "ドドゲザン",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "あく",
+       "はがね"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 39,
     "id": "umbreon",
     "en": "Umbreon",
     "name": "ブラッキー",
@@ -720,33 +747,6 @@
        "あく"
       ],
       "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 39,
-    "id": "meganium",
-    "en": "Meganium",
-    "name": "メガニウム",
-    "forms": [
-     {
-      "key": "base",
-      "label": "通常",
-      "types": [
-       "くさ"
-      ],
-      "rate": 0.0,
-      "default": false
-     },
-     {
-      "key": "mega",
-      "label": "メガ",
-      "types": [
-       "くさ",
-       "フェアリー"
-      ],
-      "rate": 100.0,
       "default": true
      }
     ]
@@ -788,87 +788,24 @@
    },
    {
     "rank": 42,
-    "id": "staraptor",
-    "en": "Staraptor",
-    "name": "ムクホーク",
+    "id": "goodrahisui",
+    "en": "Goodra-Hisui",
+    "name": "ヒスイヌメルゴン",
     "forms": [
      {
       "key": "base",
-      "label": "通常",
+      "label": null,
       "types": [
-       "ノーマル",
-       "ひこう"
+       "はがね",
+       "ドラゴン"
       ],
-      "rate": 13.9,
-      "default": false
-     },
-     {
-      "key": "mega",
-      "label": "メガ",
-      "types": [
-       "かくとう",
-       "ひこう"
-      ],
-      "rate": 86.1,
+      "rate": null,
       "default": true
      }
     ]
    },
    {
     "rank": 43,
-    "id": "indeedee",
-    "en": "Indeedee",
-    "name": "イエッサン",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "エスパー",
-       "ノーマル"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 44,
-    "id": "greninja",
-    "en": "Greninja",
-    "name": "ゲッコウガ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "みず",
-       "あく"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 45,
-    "id": "raichu",
-    "en": "Raichu",
-    "name": "ライチュウ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "でんき"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 46,
     "id": "sneasler",
     "en": "Sneasler",
     "name": "オオニューラ",
@@ -886,7 +823,7 @@
     ]
    },
    {
-    "rank": 47,
+    "rank": 44,
     "id": "porygonz",
     "en": "Porygon-Z",
     "name": "ポリゴンＺ",
@@ -903,7 +840,7 @@
     ]
    },
    {
-    "rank": 48,
+    "rank": 45,
     "id": "grimmsnarl",
     "en": "Grimmsnarl",
     "name": "オーロンゲ",
@@ -914,6 +851,69 @@
       "types": [
        "あく",
        "フェアリー"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 46,
+    "id": "staraptor",
+    "en": "Staraptor",
+    "name": "ムクホーク",
+    "forms": [
+     {
+      "key": "base",
+      "label": "通常",
+      "types": [
+       "ノーマル",
+       "ひこう"
+      ],
+      "rate": 14.5,
+      "default": false
+     },
+     {
+      "key": "mega",
+      "label": "メガ",
+      "types": [
+       "かくとう",
+       "ひこう"
+      ],
+      "rate": 85.5,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 47,
+    "id": "indeedee",
+    "en": "Indeedee",
+    "name": "イエッサン",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "エスパー",
+       "ノーマル"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 48,
+    "id": "raichu",
+    "en": "Raichu",
+    "name": "ライチュウ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "でんき"
       ],
       "rate": null,
       "default": true
@@ -940,16 +940,16 @@
    },
    {
     "rank": 50,
-    "id": "hydreigon",
-    "en": "Hydreigon",
-    "name": "サザンドラ",
+    "id": "greninja",
+    "en": "Greninja",
+    "name": "ゲッコウガ",
     "forms": [
      {
       "key": "base",
       "label": null,
       "types": [
-       "あく",
-       "ドラゴン"
+       "みず",
+       "あく"
       ],
       "rate": null,
       "default": true
@@ -1065,51 +1065,6 @@
    },
    {
     "rank": 7,
-    "id": "charizard",
-    "en": "Charizard",
-    "name": "リザードン",
-    "forms": [
-     {
-      "key": "base",
-      "label": "通常",
-      "types": [
-       "ほのお",
-       "ひこう"
-      ],
-      "rate": 98.9,
-      "default": true
-     },
-     {
-      "key": "megax",
-      "label": "メガX",
-      "types": [
-       "ほのお",
-       "ドラゴン"
-      ],
-      "rate": 1.1,
-      "default": false
-     }
-    ]
-   },
-   {
-    "rank": 8,
-    "id": "raichu",
-    "en": "Raichu",
-    "name": "ライチュウ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "でんき"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 9,
     "id": "primarina",
     "en": "Primarina",
     "name": "アシレーヌ",
@@ -1127,7 +1082,7 @@
     ]
    },
    {
-    "rank": 10,
+    "rank": 8,
     "id": "froslass",
     "en": "Froslass",
     "name": "ユキメノコ",
@@ -1145,17 +1100,44 @@
     ]
    },
    {
-    "rank": 11,
-    "id": "basculegion",
-    "en": "Basculegion",
-    "name": "イダイトウ",
+    "rank": 9,
+    "id": "charizard",
+    "en": "Charizard",
+    "name": "リザードン",
+    "forms": [
+     {
+      "key": "base",
+      "label": "通常",
+      "types": [
+       "ほのお",
+       "ひこう"
+      ],
+      "rate": 98.8,
+      "default": true
+     },
+     {
+      "key": "megax",
+      "label": "メガX",
+      "types": [
+       "ほのお",
+       "ドラゴン"
+      ],
+      "rate": 1.2,
+      "default": false
+     }
+    ]
+   },
+   {
+    "rank": 10,
+    "id": "raichu",
+    "en": "Raichu",
+    "name": "ライチュウ",
     "forms": [
      {
       "key": "base",
       "label": null,
       "types": [
-       "みず",
-       "ゴースト"
+       "でんき"
       ],
       "rate": null,
       "default": true
@@ -1163,7 +1145,7 @@
     ]
    },
    {
-    "rank": 12,
+    "rank": 11,
     "id": "garchomp",
     "en": "Garchomp",
     "name": "ガブリアス",
@@ -1175,7 +1157,7 @@
        "ドラゴン",
        "じめん"
       ],
-      "rate": 72.2,
+      "rate": 72.6,
       "default": true
      },
      {
@@ -1184,13 +1166,13 @@
       "types": [
        "ドラゴン"
       ],
-      "rate": 27.8,
+      "rate": 27.4,
       "default": false
      }
     ]
    },
    {
-    "rank": 13,
+    "rank": 12,
     "id": "incineroar",
     "en": "Incineroar",
     "name": "ガオガエン",
@@ -1201,6 +1183,24 @@
       "types": [
        "ほのお",
        "あく"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 13,
+    "id": "basculegion",
+    "en": "Basculegion",
+    "name": "イダイトウ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "みず",
+       "ゴースト"
       ],
       "rate": null,
       "default": true
@@ -1362,7 +1362,7 @@
        "ノーマル",
        "ひこう"
       ],
-      "rate": 4.9,
+      "rate": 5.0,
       "default": false
      },
      {
@@ -1372,7 +1372,7 @@
        "かくとう",
        "ひこう"
       ],
-      "rate": 95.1,
+      "rate": 95.0,
       "default": true
      }
     ]
@@ -1396,24 +1396,6 @@
    },
    {
     "rank": 24,
-    "id": "terrakion",
-    "en": "Terrakion",
-    "name": "テラキオン",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "いわ",
-       "かくとう"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 25,
     "id": "latias",
     "en": "Latias",
     "name": "ラティアス",
@@ -1431,17 +1413,17 @@
     ]
    },
    {
-    "rank": 26,
-    "id": "gardevoir",
-    "en": "Gardevoir",
-    "name": "サーナイト",
+    "rank": 25,
+    "id": "terrakion",
+    "en": "Terrakion",
+    "name": "テラキオン",
     "forms": [
      {
       "key": "base",
       "label": null,
       "types": [
-       "エスパー",
-       "フェアリー"
+       "いわ",
+       "かくとう"
       ],
       "rate": null,
       "default": true
@@ -1449,7 +1431,7 @@
     ]
    },
    {
-    "rank": 27,
+    "rank": 26,
     "id": "archaludon",
     "en": "Archaludon",
     "name": "ブリジュラス",
@@ -1460,6 +1442,24 @@
       "types": [
        "はがね",
        "ドラゴン"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 27,
+    "id": "pelipper",
+    "en": "Pelipper",
+    "name": "ペリッパー",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "みず",
+       "ひこう"
       ],
       "rate": null,
       "default": true
@@ -1486,16 +1486,16 @@
    },
    {
     "rank": 29,
-    "id": "pelipper",
-    "en": "Pelipper",
-    "name": "ペリッパー",
+    "id": "gardevoir",
+    "en": "Gardevoir",
+    "name": "サーナイト",
     "forms": [
      {
       "key": "base",
       "label": null,
       "types": [
-       "みず",
-       "ひこう"
+       "エスパー",
+       "フェアリー"
       ],
       "rate": null,
       "default": true
@@ -1504,6 +1504,34 @@
    },
    {
     "rank": 30,
+    "id": "golisopod",
+    "en": "Golisopod",
+    "name": "グソクムシャ",
+    "forms": [
+     {
+      "key": "base",
+      "label": "通常",
+      "types": [
+       "むし",
+       "みず"
+      ],
+      "rate": 2.1,
+      "default": false
+     },
+     {
+      "key": "mega",
+      "label": "メガ",
+      "types": [
+       "むし",
+       "はがね"
+      ],
+      "rate": 97.9,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 31,
     "id": "metagross",
     "en": "Metagross",
     "name": "メタグロス",
@@ -1521,53 +1549,7 @@
     ]
    },
    {
-    "rank": 31,
-    "id": "golisopod",
-    "en": "Golisopod",
-    "name": "グソクムシャ",
-    "forms": [
-     {
-      "key": "base",
-      "label": "通常",
-      "types": [
-       "むし",
-       "みず"
-      ],
-      "rate": 1.8,
-      "default": false
-     },
-     {
-      "key": "mega",
-      "label": "メガ",
-      "types": [
-       "むし",
-       "はがね"
-      ],
-      "rate": 98.2,
-      "default": true
-     }
-    ]
-   },
-   {
     "rank": 32,
-    "id": "tyranitar",
-    "en": "Tyranitar",
-    "name": "バンギラス",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "いわ",
-       "あく"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 33,
     "id": "armarouge",
     "en": "Armarouge",
     "name": "グレンアルマ",
@@ -1578,6 +1560,24 @@
       "types": [
        "ほのお",
        "エスパー"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 33,
+    "id": "tyranitar",
+    "en": "Tyranitar",
+    "name": "バンギラス",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "いわ",
+       "あく"
       ],
       "rate": null,
       "default": true
@@ -1657,16 +1657,16 @@
    },
    {
     "rank": 38,
-    "id": "excadrill",
-    "en": "Excadrill",
-    "name": "ドリュウズ",
+    "id": "ninetalesalola",
+    "en": "Ninetales-Alola",
+    "name": "アローラキュウコン",
     "forms": [
      {
       "key": "base",
       "label": null,
       "types": [
-       "じめん",
-       "はがね"
+       "こおり",
+       "フェアリー"
       ],
       "rate": null,
       "default": true
@@ -1693,6 +1693,41 @@
    },
    {
     "rank": 40,
+    "id": "excadrill",
+    "en": "Excadrill",
+    "name": "ドリュウズ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "じめん",
+       "はがね"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 41,
+    "id": "zangoose",
+    "en": "Zangoose",
+    "name": "ザングース",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "ノーマル"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 42,
     "id": "dragonite",
     "en": "Dragonite",
     "name": "カイリュー",
@@ -1710,16 +1745,16 @@
     ]
    },
    {
-    "rank": 41,
-    "id": "ninetalesalola",
-    "en": "Ninetales-Alola",
-    "name": "アローラキュウコン",
+    "rank": 43,
+    "id": "grimmsnarl",
+    "en": "Grimmsnarl",
+    "name": "オーロンゲ",
     "forms": [
      {
       "key": "base",
       "label": null,
       "types": [
-       "こおり",
+       "あく",
        "フェアリー"
       ],
       "rate": null,
@@ -1728,24 +1763,7 @@
     ]
    },
    {
-    "rank": 42,
-    "id": "zangoose",
-    "en": "Zangoose",
-    "name": "ザングース",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "ノーマル"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 43,
+    "rank": 44,
     "id": "indeedee",
     "en": "Indeedee",
     "name": "イエッサン",
@@ -1763,35 +1781,17 @@
     ]
    },
    {
-    "rank": 44,
-    "id": "tatsugiridroopy",
-    "en": "Tatsugiri-Droopy",
-    "name": "シャリタツ(Droopy)",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "ドラゴン",
-       "みず"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
     "rank": 45,
-    "id": "grimmsnarl",
-    "en": "Grimmsnarl",
-    "name": "オーロンゲ",
+    "id": "camerupt",
+    "en": "Camerupt",
+    "name": "バクーダ",
     "forms": [
      {
       "key": "base",
       "label": null,
       "types": [
-       "あく",
-       "フェアリー"
+       "ほのお",
+       "じめん"
       ],
       "rate": null,
       "default": true
@@ -1818,16 +1818,16 @@
    },
    {
     "rank": 47,
-    "id": "camerupt",
-    "en": "Camerupt",
-    "name": "バクーダ",
+    "id": "tatsugiridroopy",
+    "en": "Tatsugiri-Droopy",
+    "name": "シャリタツ(Droopy)",
     "forms": [
      {
       "key": "base",
       "label": null,
       "types": [
-       "ほのお",
-       "じめん"
+       "ドラゴン",
+       "みず"
       ],
       "rate": null,
       "default": true
@@ -1836,15 +1836,16 @@
    },
    {
     "rank": 48,
-    "id": "torkoal",
-    "en": "Torkoal",
-    "name": "コータス",
+    "id": "annihilape",
+    "en": "Annihilape",
+    "name": "コノヨザル",
     "forms": [
      {
       "key": "base",
       "label": null,
       "types": [
-       "ほのお"
+       "かくとう",
+       "ゴースト"
       ],
       "rate": null,
       "default": true
@@ -1871,16 +1872,15 @@
    },
    {
     "rank": 50,
-    "id": "annihilape",
-    "en": "Annihilape",
-    "name": "コノヨザル",
+    "id": "torkoal",
+    "en": "Torkoal",
+    "name": "コータス",
     "forms": [
      {
       "key": "base",
       "label": null,
       "types": [
-       "かくとう",
-       "ゴースト"
+       "ほのお"
       ],
       "rate": null,
       "default": true
