@@ -1,6 +1,6 @@
 {
  "season": "M9",
- "dataDate": "06/12/2026",
+ "dataDate": "07/12/2026",
  "source": {
   "ranking": "https://championsbattledata.com/",
   "names": "https://pokeapi.co/"
@@ -389,7 +389,7 @@
        "みず",
        "ひこう"
       ],
-      "rate": 56.1,
+      "rate": 56.2,
       "default": true
      },
      {
@@ -399,7 +399,7 @@
        "みず",
        "あく"
       ],
-      "rate": 43.9,
+      "rate": 43.8,
       "default": false
      }
     ]
@@ -647,7 +647,7 @@
       "types": [
        "くさ"
       ],
-      "rate": 0.1,
+      "rate": 0.2,
       "default": false
      },
      {
@@ -657,7 +657,7 @@
        "くさ",
        "フェアリー"
       ],
-      "rate": 99.9,
+      "rate": 99.8,
       "default": true
      }
     ]
@@ -1095,7 +1095,7 @@
        "ドラゴン",
        "じめん"
       ],
-      "rate": 73.4,
+      "rate": 72.9,
       "default": true
      },
      {
@@ -1104,7 +1104,7 @@
       "types": [
        "ドラゴン"
       ],
-      "rate": 26.6,
+      "rate": 27.1,
       "default": false
      }
     ]
@@ -1164,6 +1164,24 @@
    },
    {
     "rank": 12,
+    "id": "basculegion",
+    "en": "Basculegion",
+    "name": "イダイトウ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "みず",
+       "ゴースト"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 13,
     "id": "charizard",
     "en": "Charizard",
     "name": "リザードン",
@@ -1187,24 +1205,6 @@
       ],
       "rate": 1.8,
       "default": false
-     }
-    ]
-   },
-   {
-    "rank": 13,
-    "id": "basculegion",
-    "en": "Basculegion",
-    "name": "イダイトウ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "みず",
-       "ゴースト"
-      ],
-      "rate": null,
-      "default": true
      }
     ]
    },
@@ -1433,24 +1433,6 @@
    },
    {
     "rank": 26,
-    "id": "archaludon",
-    "en": "Archaludon",
-    "name": "ブリジュラス",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "はがね",
-       "ドラゴン"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 27,
     "id": "pelipper",
     "en": "Pelipper",
     "name": "ペリッパー",
@@ -1461,6 +1443,24 @@
       "types": [
        "みず",
        "ひこう"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 27,
+    "id": "archaludon",
+    "en": "Archaludon",
+    "name": "ブリジュラス",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "はがね",
+       "ドラゴン"
       ],
       "rate": null,
       "default": true
@@ -1783,24 +1783,6 @@
    },
    {
     "rank": 45,
-    "id": "indeedee",
-    "en": "Indeedee",
-    "name": "イエッサン",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "エスパー",
-       "ノーマル"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 46,
     "id": "flamigo",
     "en": "Flamigo",
     "name": "カラミンゴ",
@@ -1811,6 +1793,24 @@
       "types": [
        "ひこう",
        "かくとう"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 46,
+    "id": "indeedee",
+    "en": "Indeedee",
+    "name": "イエッサン",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "エスパー",
+       "ノーマル"
       ],
       "rate": null,
       "default": true
