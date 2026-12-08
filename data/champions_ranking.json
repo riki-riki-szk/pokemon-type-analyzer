@@ -39,7 +39,7 @@
        "ドラゴン",
        "じめん"
       ],
-      "rate": 65.5,
+      "rate": 65.6,
       "default": true
      },
      {
@@ -48,7 +48,7 @@
       "types": [
        "ドラゴン"
       ],
-      "rate": 34.5,
+      "rate": 34.4,
       "default": false
      }
     ]
@@ -326,7 +326,7 @@
        "ほのお",
        "ひこう"
       ],
-      "rate": 65.0,
+      "rate": 64.9,
       "default": true
      },
      {
@@ -336,7 +336,7 @@
        "ほのお",
        "ドラゴン"
       ],
-      "rate": 35.0,
+      "rate": 35.1,
       "default": false
      }
     ]
@@ -389,7 +389,7 @@
        "みず",
        "ひこう"
       ],
-      "rate": 57.1,
+      "rate": 57.2,
       "default": true
      },
      {
@@ -399,7 +399,7 @@
        "みず",
        "あく"
       ],
-      "rate": 42.9,
+      "rate": 42.8,
       "default": false
      }
     ]
@@ -1095,7 +1095,7 @@
        "ドラゴン",
        "じめん"
       ],
-      "rate": 71.9,
+      "rate": 71.8,
       "default": true
      },
      {
@@ -1104,7 +1104,7 @@
       "types": [
        "ドラゴン"
       ],
-      "rate": 28.1,
+      "rate": 28.2,
       "default": false
      }
     ]
@@ -1415,24 +1415,6 @@
    },
    {
     "rank": 25,
-    "id": "latias",
-    "en": "Latias",
-    "name": "ラティアス",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "ドラゴン",
-       "エスパー"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 26,
     "id": "archaludon",
     "en": "Archaludon",
     "name": "ブリジュラス",
@@ -1443,6 +1425,24 @@
       "types": [
        "はがね",
        "ドラゴン"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 26,
+    "id": "latias",
+    "en": "Latias",
+    "name": "ラティアス",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "ドラゴン",
+       "エスパー"
       ],
       "rate": null,
       "default": true
@@ -1783,6 +1783,24 @@
    },
    {
     "rank": 45,
+    "id": "venusaur",
+    "en": "Venusaur",
+    "name": "フシギバナ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "くさ",
+       "どく"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 46,
     "id": "annihilape",
     "en": "Annihilape",
     "name": "コノヨザル",
@@ -1800,7 +1818,7 @@
     ]
    },
    {
-    "rank": 46,
+    "rank": 47,
     "id": "flamigo",
     "en": "Flamigo",
     "name": "カラミンゴ",
@@ -1811,24 +1829,6 @@
       "types": [
        "ひこう",
        "かくとう"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 47,
-    "id": "venusaur",
-    "en": "Venusaur",
-    "name": "フシギバナ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "くさ",
-       "どく"
       ],
       "rate": null,
       "default": true
