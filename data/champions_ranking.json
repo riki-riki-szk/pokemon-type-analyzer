@@ -1,6 +1,6 @@
 {
  "season": "M9",
- "dataDate": "08/12/2026",
+ "dataDate": "09/12/2026",
  "source": {
   "ranking": "https://championsbattledata.com/",
   "names": "https://pokeapi.co/"
@@ -326,7 +326,7 @@
        "ほのお",
        "ひこう"
       ],
-      "rate": 64.3,
+      "rate": 64.1,
       "default": true
      },
      {
@@ -336,7 +336,7 @@
        "ほのお",
        "ドラゴン"
       ],
-      "rate": 35.7,
+      "rate": 35.9,
       "default": false
      }
     ]
@@ -389,7 +389,7 @@
        "みず",
        "ひこう"
       ],
-      "rate": 57.7,
+      "rate": 57.8,
       "default": true
      },
      {
@@ -399,7 +399,7 @@
        "みず",
        "あく"
       ],
-      "rate": 42.3,
+      "rate": 42.2,
       "default": false
      }
     ]
@@ -925,7 +925,7 @@
        "ノーマル",
        "ひこう"
       ],
-      "rate": 12.9,
+      "rate": 12.8,
       "default": false
      },
      {
@@ -935,7 +935,7 @@
        "かくとう",
        "ひこう"
       ],
-      "rate": 87.1,
+      "rate": 87.2,
       "default": true
      }
     ]
@@ -1095,7 +1095,7 @@
        "ドラゴン",
        "じめん"
       ],
-      "rate": 71.7,
+      "rate": 71.6,
       "default": true
      },
      {
@@ -1104,7 +1104,7 @@
       "types": [
        "ドラゴン"
       ],
-      "rate": 28.3,
+      "rate": 28.4,
       "default": false
      }
     ]
@@ -1311,7 +1311,7 @@
        "ノーマル",
        "ひこう"
       ],
-      "rate": 4.9,
+      "rate": 4.8,
       "default": false
      },
      {
@@ -1321,7 +1321,7 @@
        "かくとう",
        "ひこう"
       ],
-      "rate": 95.1,
+      "rate": 95.2,
       "default": true
      }
     ]
@@ -1837,24 +1837,6 @@
    },
    {
     "rank": 48,
-    "id": "flamigo",
-    "en": "Flamigo",
-    "name": "カラミンゴ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "ひこう",
-       "かくとう"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 49,
     "id": "indeedee",
     "en": "Indeedee",
     "name": "イエッサン",
@@ -1865,6 +1847,24 @@
       "types": [
        "エスパー",
        "ノーマル"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 49,
+    "id": "flamigo",
+    "en": "Flamigo",
+    "name": "カラミンゴ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "ひこう",
+       "かくとう"
       ],
       "rate": null,
       "default": true
