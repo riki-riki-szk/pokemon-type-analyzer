@@ -1104,7 +1104,7 @@
        "ドラゴン",
        "じめん"
       ],
-      "rate": 71.6,
+      "rate": 71.7,
       "default": true
      },
      {
@@ -1113,7 +1113,7 @@
       "types": [
        "ドラゴン"
       ],
-      "rate": 28.4,
+      "rate": 28.3,
       "default": false
      }
     ]
@@ -1220,7 +1220,7 @@
        "ほのお",
        "ひこう"
       ],
-      "rate": 97.3,
+      "rate": 97.2,
       "default": true
      },
      {
@@ -1230,7 +1230,7 @@
        "ほのお",
        "ドラゴン"
       ],
-      "rate": 2.7,
+      "rate": 2.8,
       "default": false
      }
     ]
@@ -1409,23 +1409,6 @@
    },
    {
     "rank": 24,
-    "id": "dondozo",
-    "en": "Dondozo",
-    "name": "ヘイラッシャ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "みず"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 25,
     "id": "golisopod",
     "en": "Golisopod",
     "name": "グソクムシャ",
@@ -1448,6 +1431,23 @@
        "はがね"
       ],
       "rate": 96.9,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 25,
+    "id": "dondozo",
+    "en": "Dondozo",
+    "name": "ヘイラッシャ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "みず"
+      ],
+      "rate": null,
       "default": true
      }
     ]
@@ -1810,24 +1810,6 @@
    },
    {
     "rank": 46,
-    "id": "annihilape",
-    "en": "Annihilape",
-    "name": "コノヨザル",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "かくとう",
-       "ゴースト"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 47,
     "id": "sableye",
     "en": "Sableye",
     "name": "ヤミラミ",
@@ -1837,6 +1819,24 @@
       "label": null,
       "types": [
        "あく",
+       "ゴースト"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 47,
+    "id": "annihilape",
+    "en": "Annihilape",
+    "name": "コノヨザル",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "かくとう",
        "ゴースト"
       ],
       "rate": null,
