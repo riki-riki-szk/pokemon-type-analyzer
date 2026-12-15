@@ -39,7 +39,7 @@
        "ドラゴン",
        "じめん"
       ],
-      "rate": 67.2,
+      "rate": 67.3,
       "default": true
      },
      {
@@ -48,7 +48,7 @@
       "types": [
        "ドラゴン"
       ],
-      "rate": 32.8,
+      "rate": 32.7,
       "default": false
      }
     ]
@@ -378,34 +378,6 @@
    },
    {
     "rank": 20,
-    "id": "gyarados",
-    "en": "Gyarados",
-    "name": "ギャラドス",
-    "forms": [
-     {
-      "key": "base",
-      "label": "通常",
-      "types": [
-       "みず",
-       "ひこう"
-      ],
-      "rate": 59.1,
-      "default": true
-     },
-     {
-      "key": "mega",
-      "label": "メガ",
-      "types": [
-       "みず",
-       "あく"
-      ],
-      "rate": 40.9,
-      "default": false
-     }
-    ]
-   },
-   {
-    "rank": 21,
     "id": "gengar",
     "en": "Gengar",
     "name": "ゲンガー",
@@ -419,6 +391,34 @@
       ],
       "rate": null,
       "default": true
+     }
+    ]
+   },
+   {
+    "rank": 21,
+    "id": "gyarados",
+    "en": "Gyarados",
+    "name": "ギャラドス",
+    "forms": [
+     {
+      "key": "base",
+      "label": "通常",
+      "types": [
+       "みず",
+       "ひこう"
+      ],
+      "rate": 59.0,
+      "default": true
+     },
+     {
+      "key": "mega",
+      "label": "メガ",
+      "types": [
+       "みず",
+       "あく"
+      ],
+      "rate": 41.0,
+      "default": false
      }
     ]
    },
@@ -789,16 +789,16 @@
    },
    {
     "rank": 42,
-    "id": "indeedee",
-    "en": "Indeedee",
-    "name": "イエッサン",
+    "id": "sneasler",
+    "en": "Sneasler",
+    "name": "オオニューラ",
     "forms": [
      {
       "key": "base",
       "label": null,
       "types": [
-       "エスパー",
-       "ノーマル"
+       "かくとう",
+       "どく"
       ],
       "rate": null,
       "default": true
@@ -825,16 +825,16 @@
    },
    {
     "rank": 44,
-    "id": "sneasler",
-    "en": "Sneasler",
-    "name": "オオニューラ",
+    "id": "indeedee",
+    "en": "Indeedee",
+    "name": "イエッサン",
     "forms": [
      {
       "key": "base",
       "label": null,
       "types": [
-       "かくとう",
-       "どく"
+       "エスパー",
+       "ノーマル"
       ],
       "rate": null,
       "default": true
@@ -888,7 +888,7 @@
       "types": [
        "フェアリー"
       ],
-      "rate": 15.9,
+      "rate": 15.8,
       "default": false
      },
      {
@@ -898,7 +898,7 @@
        "フェアリー",
        "ひこう"
       ],
-      "rate": 84.1,
+      "rate": 84.2,
       "default": true
      }
     ]
@@ -1137,24 +1137,6 @@
    },
    {
     "rank": 10,
-    "id": "froslass",
-    "en": "Froslass",
-    "name": "ユキメノコ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "こおり",
-       "ゴースト"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 11,
     "id": "incineroar",
     "en": "Incineroar",
     "name": "ガオガエン",
@@ -1165,6 +1147,24 @@
       "types": [
        "ほのお",
        "あく"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 11,
+    "id": "froslass",
+    "en": "Froslass",
+    "name": "ユキメノコ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "こおり",
+       "ゴースト"
       ],
       "rate": null,
       "default": true
@@ -1882,16 +1882,15 @@
    },
    {
     "rank": 50,
-    "id": "volcarona",
-    "en": "Volcarona",
-    "name": "ウルガモス",
+    "id": "regice",
+    "en": "Regice",
+    "name": "レジアイス",
     "forms": [
      {
       "key": "base",
       "label": null,
       "types": [
-       "むし",
-       "ほのお"
+       "こおり"
       ],
       "rate": null,
       "default": true
