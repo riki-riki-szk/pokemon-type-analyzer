@@ -361,23 +361,6 @@
    },
    {
     "rank": 19,
-    "id": "regieleki",
-    "en": "Regieleki",
-    "name": "レジエレキ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "でんき"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 20,
     "id": "gengar",
     "en": "Gengar",
     "name": "ゲンガー",
@@ -388,6 +371,23 @@
       "types": [
        "ゴースト",
        "どく"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 20,
+    "id": "regieleki",
+    "en": "Regieleki",
+    "name": "レジエレキ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "でんき"
       ],
       "rate": null,
       "default": true
@@ -407,7 +407,7 @@
        "みず",
        "ひこう"
       ],
-      "rate": 58.9,
+      "rate": 58.8,
       "default": true
      },
      {
@@ -417,7 +417,7 @@
        "みず",
        "あく"
       ],
-      "rate": 41.1,
+      "rate": 41.2,
       "default": false
      }
     ]
@@ -477,24 +477,6 @@
    },
    {
     "rank": 25,
-    "id": "greninjabond",
-    "en": "Greninja-Bond",
-    "name": "ゲッコウガ(Bond)",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "みず",
-       "あく"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 26,
     "id": "baxcalibur",
     "en": "Baxcalibur",
     "name": "セグレイブ",
@@ -505,6 +487,24 @@
       "types": [
        "ドラゴン",
        "こおり"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 26,
+    "id": "greninjabond",
+    "en": "Greninja-Bond",
+    "name": "ゲッコウガ(Bond)",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "みず",
+       "あく"
       ],
       "rate": null,
       "default": true
@@ -888,7 +888,7 @@
       "types": [
        "フェアリー"
       ],
-      "rate": 15.8,
+      "rate": 15.7,
       "default": false
      },
      {
@@ -898,7 +898,7 @@
        "フェアリー",
        "ひこう"
       ],
-      "rate": 84.2,
+      "rate": 84.3,
       "default": true
      }
     ]
@@ -1560,24 +1560,6 @@
    },
    {
     "rank": 32,
-    "id": "latios",
-    "en": "Latios",
-    "name": "ラティオス",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "ドラゴン",
-       "エスパー"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 33,
     "id": "armarouge",
     "en": "Armarouge",
     "name": "グレンアルマ",
@@ -1587,6 +1569,24 @@
       "label": null,
       "types": [
        "ほのお",
+       "エスパー"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 33,
+    "id": "latios",
+    "en": "Latios",
+    "name": "ラティオス",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "ドラゴン",
        "エスパー"
       ],
       "rate": null,
