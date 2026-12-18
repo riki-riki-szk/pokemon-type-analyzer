@@ -407,7 +407,7 @@
        "みず",
        "ひこう"
       ],
-      "rate": 58.4,
+      "rate": 58.3,
       "default": true
      },
      {
@@ -417,7 +417,7 @@
        "みず",
        "あく"
       ],
-      "rate": 41.6,
+      "rate": 41.7,
       "default": false
      }
     ]
@@ -1402,7 +1402,7 @@
        "むし",
        "みず"
       ],
-      "rate": 3.1,
+      "rate": 3.2,
       "default": false
      },
      {
@@ -1412,7 +1412,7 @@
        "むし",
        "はがね"
       ],
-      "rate": 96.9,
+      "rate": 96.8,
       "default": true
      }
     ]
@@ -1578,6 +1578,23 @@
    },
    {
     "rank": 33,
+    "id": "milotic",
+    "en": "Milotic",
+    "name": "ミロカロス",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "みず"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 34,
     "id": "latios",
     "en": "Latios",
     "name": "ラティオス",
@@ -1588,23 +1605,6 @@
       "types": [
        "ドラゴン",
        "エスパー"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 34,
-    "id": "milotic",
-    "en": "Milotic",
-    "name": "ミロカロス",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "みず"
       ],
       "rate": null,
       "default": true
@@ -1757,24 +1757,6 @@
    },
    {
     "rank": 43,
-    "id": "sableye",
-    "en": "Sableye",
-    "name": "ヤミラミ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "あく",
-       "ゴースト"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 44,
     "id": "venusaur",
     "en": "Venusaur",
     "name": "フシギバナ",
@@ -1785,6 +1767,24 @@
       "types": [
        "くさ",
        "どく"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 44,
+    "id": "sableye",
+    "en": "Sableye",
+    "name": "ヤミラミ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "あく",
+       "ゴースト"
       ],
       "rate": null,
       "default": true
