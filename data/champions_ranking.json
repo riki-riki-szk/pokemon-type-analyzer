@@ -1,6 +1,6 @@
 {
  "season": "M9",
- "dataDate": "18/12/2026",
+ "dataDate": "19/12/2026",
  "source": {
   "ranking": "https://championsbattledata.com/",
   "names": "https://pokeapi.co/"
@@ -39,7 +39,7 @@
        "ドラゴン",
        "じめん"
       ],
-      "rate": 67.5,
+      "rate": 67.6,
       "default": true
      },
      {
@@ -48,7 +48,7 @@
       "types": [
        "ドラゴン"
       ],
-      "rate": 32.5,
+      "rate": 32.4,
       "default": false
      }
     ]
@@ -155,24 +155,6 @@
    },
    {
     "rank": 8,
-    "id": "dragonite",
-    "en": "Dragonite",
-    "name": "カイリュー",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "ドラゴン",
-       "ひこう"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 9,
     "id": "archaludon",
     "en": "Archaludon",
     "name": "ブリジュラス",
@@ -183,6 +165,24 @@
       "types": [
        "はがね",
        "ドラゴン"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 9,
+    "id": "dragonite",
+    "en": "Dragonite",
+    "name": "カイリュー",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "ドラゴン",
+       "ひこう"
       ],
       "rate": null,
       "default": true
@@ -308,7 +308,7 @@
        "ほのお",
        "ひこう"
       ],
-      "rate": 63.2,
+      "rate": 63.4,
       "default": true
      },
      {
@@ -318,7 +318,7 @@
        "ほのお",
        "ドラゴン"
       ],
-      "rate": 36.8,
+      "rate": 36.6,
       "default": false
      }
     ]
@@ -425,7 +425,7 @@
        "みず",
        "ひこう"
       ],
-      "rate": 58.1,
+      "rate": 58.0,
       "default": true
      },
      {
@@ -435,7 +435,7 @@
        "みず",
        "あく"
       ],
-      "rate": 41.9,
+      "rate": 42.0,
       "default": false
      }
     ]
@@ -460,16 +460,15 @@
    },
    {
     "rank": 24,
-    "id": "baxcalibur",
-    "en": "Baxcalibur",
-    "name": "セグレイブ",
+    "id": "dondozo",
+    "en": "Dondozo",
+    "name": "ヘイラッシャ",
     "forms": [
      {
       "key": "base",
       "label": null,
       "types": [
-       "ドラゴン",
-       "こおり"
+       "みず"
       ],
       "rate": null,
       "default": true
@@ -495,15 +494,16 @@
    },
    {
     "rank": 26,
-    "id": "dondozo",
-    "en": "Dondozo",
-    "name": "ヘイラッシャ",
+    "id": "baxcalibur",
+    "en": "Baxcalibur",
+    "name": "セグレイブ",
     "forms": [
      {
       "key": "base",
       "label": null,
       "types": [
-       "みず"
+       "ドラゴン",
+       "こおり"
       ],
       "rate": null,
       "default": true
@@ -620,23 +620,6 @@
    },
    {
     "rank": 33,
-    "id": "zangoose",
-    "en": "Zangoose",
-    "name": "ザングース",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "ノーマル"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 34,
     "id": "mawile",
     "en": "Mawile",
     "name": "クチート",
@@ -647,6 +630,23 @@
       "types": [
        "はがね",
        "フェアリー"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 34,
+    "id": "zangoose",
+    "en": "Zangoose",
+    "name": "ザングース",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "ノーマル"
       ],
       "rate": null,
       "default": true
@@ -753,16 +753,15 @@
    },
    {
     "rank": 40,
-    "id": "goodrahisui",
-    "en": "Goodra-Hisui",
-    "name": "ヒスイヌメルゴン",
+    "id": "milotic",
+    "en": "Milotic",
+    "name": "ミロカロス",
     "forms": [
      {
       "key": "base",
       "label": null,
       "types": [
-       "はがね",
-       "ドラゴン"
+       "みず"
       ],
       "rate": null,
       "default": true
@@ -789,15 +788,16 @@
    },
    {
     "rank": 42,
-    "id": "milotic",
-    "en": "Milotic",
-    "name": "ミロカロス",
+    "id": "goodrahisui",
+    "en": "Goodra-Hisui",
+    "name": "ヒスイヌメルゴン",
     "forms": [
      {
       "key": "base",
       "label": null,
       "types": [
-       "みず"
+       "はがね",
+       "ドラゴン"
       ],
       "rate": null,
       "default": true
@@ -916,7 +916,7 @@
        "ノーマル",
        "ひこう"
       ],
-      "rate": 11.6,
+      "rate": 11.7,
       "default": false
      },
      {
@@ -926,7 +926,7 @@
        "かくとう",
        "ひこう"
       ],
-      "rate": 88.4,
+      "rate": 88.3,
       "default": true
      }
     ]
@@ -950,16 +950,16 @@
    },
    {
     "rank": 50,
-    "id": "slowkinggalar",
-    "en": "Slowking-Galar",
-    "name": "ガラルヤドキング",
+    "id": "skeledirge",
+    "en": "Skeledirge",
+    "name": "ラウドボーン",
     "forms": [
      {
       "key": "base",
       "label": null,
       "types": [
-       "どく",
-       "エスパー"
+       "ほのお",
+       "ゴースト"
       ],
       "rate": null,
       "default": true
@@ -1104,7 +1104,7 @@
        "ドラゴン",
        "じめん"
       ],
-      "rate": 71.4,
+      "rate": 71.5,
       "default": true
      },
      {
@@ -1113,7 +1113,7 @@
       "types": [
        "ドラゴン"
       ],
-      "rate": 28.6,
+      "rate": 28.5,
       "default": false
      }
     ]
@@ -1284,7 +1284,7 @@
        "ノーマル",
        "ひこう"
       ],
-      "rate": 5.2,
+      "rate": 5.4,
       "default": false
      },
      {
@@ -1294,7 +1294,7 @@
        "かくとう",
        "ひこう"
       ],
-      "rate": 94.8,
+      "rate": 94.6,
       "default": true
      }
     ]
@@ -1402,7 +1402,7 @@
        "むし",
        "みず"
       ],
-      "rate": 3.3,
+      "rate": 3.2,
       "default": false
      },
      {
@@ -1412,7 +1412,7 @@
        "むし",
        "はがね"
       ],
-      "rate": 96.7,
+      "rate": 96.8,
       "default": true
      }
     ]
@@ -1489,23 +1489,6 @@
    },
    {
     "rank": 28,
-    "id": "floetteeternal",
-    "en": "Floette-Eternal",
-    "name": "フラエッテ(えいえんのはな)",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "フェアリー"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 29,
     "id": "sinistcha",
     "en": "Sinistcha",
     "name": "ヤバソチャ",
@@ -1516,6 +1499,23 @@
       "types": [
        "くさ",
        "ゴースト"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 29,
+    "id": "floetteeternal",
+    "en": "Floette-Eternal",
+    "name": "フラエッテ(えいえんのはな)",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "フェアリー"
       ],
       "rate": null,
       "default": true
@@ -1542,24 +1542,6 @@
    },
    {
     "rank": 31,
-    "id": "tatsugiri",
-    "en": "Tatsugiri",
-    "name": "シャリタツ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "ドラゴン",
-       "みず"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 32,
     "id": "armarouge",
     "en": "Armarouge",
     "name": "グレンアルマ",
@@ -1570,6 +1552,24 @@
       "types": [
        "ほのお",
        "エスパー"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 32,
+    "id": "tatsugiri",
+    "en": "Tatsugiri",
+    "name": "シャリタツ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "ドラゴン",
+       "みず"
       ],
       "rate": null,
       "default": true
