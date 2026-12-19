@@ -425,7 +425,7 @@
        "みず",
        "ひこう"
       ],
-      "rate": 58.2,
+      "rate": 58.1,
       "default": true
      },
      {
@@ -435,7 +435,7 @@
        "みず",
        "あく"
       ],
-      "rate": 41.8,
+      "rate": 41.9,
       "default": false
      }
     ]
@@ -460,23 +460,6 @@
    },
    {
     "rank": 24,
-    "id": "cinderace",
-    "en": "Cinderace",
-    "name": "エースバーン",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "ほのお"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 25,
     "id": "baxcalibur",
     "en": "Baxcalibur",
     "name": "セグレイブ",
@@ -487,6 +470,23 @@
       "types": [
        "ドラゴン",
        "こおり"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 25,
+    "id": "cinderace",
+    "en": "Cinderace",
+    "name": "エースバーン",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "ほのお"
       ],
       "rate": null,
       "default": true
@@ -1104,7 +1104,7 @@
        "ドラゴン",
        "じめん"
       ],
-      "rate": 71.5,
+      "rate": 71.4,
       "default": true
      },
      {
@@ -1113,7 +1113,7 @@
       "types": [
        "ドラゴン"
       ],
-      "rate": 28.5,
+      "rate": 28.6,
       "default": false
      }
     ]
@@ -1138,23 +1138,6 @@
    },
    {
     "rank": 10,
-    "id": "raichu",
-    "en": "Raichu",
-    "name": "ライチュウ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "でんき"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 11,
     "id": "basculegion",
     "en": "Basculegion",
     "name": "イダイトウ",
@@ -1165,6 +1148,23 @@
       "types": [
        "みず",
        "ゴースト"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 11,
+    "id": "raichu",
+    "en": "Raichu",
+    "name": "ライチュウ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "でんき"
       ],
       "rate": null,
       "default": true
@@ -1220,7 +1220,7 @@
        "ほのお",
        "ひこう"
       ],
-      "rate": 97.0,
+      "rate": 96.9,
       "default": true
      },
      {
@@ -1230,7 +1230,7 @@
        "ほのお",
        "ドラゴン"
       ],
-      "rate": 3.0,
+      "rate": 3.1,
       "default": false
      }
     ]
@@ -1402,7 +1402,7 @@
        "むし",
        "みず"
       ],
-      "rate": 3.2,
+      "rate": 3.3,
       "default": false
      },
      {
@@ -1412,7 +1412,7 @@
        "むし",
        "はがね"
       ],
-      "rate": 96.8,
+      "rate": 96.7,
       "default": true
      }
     ]
@@ -1542,24 +1542,6 @@
    },
    {
     "rank": 31,
-    "id": "armarouge",
-    "en": "Armarouge",
-    "name": "グレンアルマ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "ほのお",
-       "エスパー"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 32,
     "id": "tatsugiri",
     "en": "Tatsugiri",
     "name": "シャリタツ",
@@ -1570,6 +1552,24 @@
       "types": [
        "ドラゴン",
        "みず"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 32,
+    "id": "armarouge",
+    "en": "Armarouge",
+    "name": "グレンアルマ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "ほのお",
+       "エスパー"
       ],
       "rate": null,
       "default": true
