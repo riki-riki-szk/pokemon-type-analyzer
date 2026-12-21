@@ -379,23 +379,6 @@
    },
    {
     "rank": 20,
-    "id": "regieleki",
-    "en": "Regieleki",
-    "name": "レジエレキ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "でんき"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 21,
     "id": "gholdengo",
     "en": "Gholdengo",
     "name": "サーフゴー",
@@ -406,6 +389,23 @@
       "types": [
        "はがね",
        "ゴースト"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 21,
+    "id": "regieleki",
+    "en": "Regieleki",
+    "name": "レジエレキ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "でんき"
       ],
       "rate": null,
       "default": true
@@ -869,24 +869,6 @@
    },
    {
     "rank": 46,
-    "id": "ceruledge",
-    "en": "Ceruledge",
-    "name": "ソウブレイズ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "ほのお",
-       "ゴースト"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 47,
     "id": "indeedee",
     "en": "Indeedee",
     "name": "イエッサン",
@@ -897,6 +879,24 @@
       "types": [
        "エスパー",
        "ノーマル"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 47,
+    "id": "ceruledge",
+    "en": "Ceruledge",
+    "name": "ソウブレイズ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "ほのお",
+       "ゴースト"
       ],
       "rate": null,
       "default": true
@@ -1220,7 +1220,7 @@
        "ほのお",
        "ひこう"
       ],
-      "rate": 96.8,
+      "rate": 96.7,
       "default": true
      },
      {
@@ -1230,7 +1230,7 @@
        "ほのお",
        "ドラゴン"
       ],
-      "rate": 3.2,
+      "rate": 3.3,
       "default": false
      }
     ]
@@ -1355,24 +1355,6 @@
    },
    {
     "rank": 21,
-    "id": "archaludon",
-    "en": "Archaludon",
-    "name": "ブリジュラス",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "はがね",
-       "ドラゴン"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 22,
     "id": "pelipper",
     "en": "Pelipper",
     "name": "ペリッパー",
@@ -1383,6 +1365,24 @@
       "types": [
        "みず",
        "ひこう"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 22,
+    "id": "archaludon",
+    "en": "Archaludon",
+    "name": "ブリジュラス",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "はがね",
+       "ドラゴン"
       ],
       "rate": null,
       "default": true
@@ -1828,24 +1828,6 @@
    },
    {
     "rank": 47,
-    "id": "annihilape",
-    "en": "Annihilape",
-    "name": "コノヨザル",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "かくとう",
-       "ゴースト"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 48,
     "id": "swampert",
     "en": "Swampert",
     "name": "ラグラージ",
@@ -1856,6 +1838,24 @@
       "types": [
        "みず",
        "じめん"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 48,
+    "id": "annihilape",
+    "en": "Annihilape",
+    "name": "コノヨザル",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "かくとう",
+       "ゴースト"
       ],
       "rate": null,
       "default": true
