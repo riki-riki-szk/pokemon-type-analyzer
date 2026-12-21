@@ -1,6 +1,6 @@
 {
  "season": "M9",
- "dataDate": "20/12/2026",
+ "dataDate": "21/12/2026",
  "source": {
   "ranking": "https://championsbattledata.com/",
   "names": "https://pokeapi.co/"
@@ -119,24 +119,6 @@
    },
    {
     "rank": 6,
-    "id": "latios",
-    "en": "Latios",
-    "name": "ラティオス",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "ドラゴン",
-       "エスパー"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 7,
     "id": "meowscarada",
     "en": "Meowscarada",
     "name": "マスカーニャ",
@@ -147,6 +129,24 @@
       "types": [
        "くさ",
        "あく"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 7,
+    "id": "latios",
+    "en": "Latios",
+    "name": "ラティオス",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "ドラゴン",
+       "エスパー"
       ],
       "rate": null,
       "default": true
@@ -308,7 +308,7 @@
        "ほのお",
        "ひこう"
       ],
-      "rate": 63.6,
+      "rate": 63.7,
       "default": true
      },
      {
@@ -318,7 +318,7 @@
        "ほのお",
        "ドラゴン"
       ],
-      "rate": 36.4,
+      "rate": 36.3,
       "default": false
      }
     ]
@@ -397,23 +397,6 @@
    },
    {
     "rank": 21,
-    "id": "regieleki",
-    "en": "Regieleki",
-    "name": "レジエレキ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "でんき"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 22,
     "id": "metagross",
     "en": "Metagross",
     "name": "メタグロス",
@@ -424,6 +407,23 @@
       "types": [
        "はがね",
        "エスパー"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 22,
+    "id": "regieleki",
+    "en": "Regieleki",
+    "name": "レジエレキ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "でんき"
       ],
       "rate": null,
       "default": true
@@ -443,7 +443,7 @@
        "みず",
        "ひこう"
       ],
-      "rate": 58.0,
+      "rate": 57.9,
       "default": true
      },
      {
@@ -453,22 +453,23 @@
        "みず",
        "あく"
       ],
-      "rate": 42.0,
+      "rate": 42.1,
       "default": false
      }
     ]
    },
    {
     "rank": 24,
-    "id": "dondozo",
-    "en": "Dondozo",
-    "name": "ヘイラッシャ",
+    "id": "greninjabond",
+    "en": "Greninja-Bond",
+    "name": "ゲッコウガ(Bond)",
     "forms": [
      {
       "key": "base",
       "label": null,
       "types": [
-       "みず"
+       "みず",
+       "あく"
       ],
       "rate": null,
       "default": true
@@ -477,23 +478,6 @@
    },
    {
     "rank": 25,
-    "id": "cinderace",
-    "en": "Cinderace",
-    "name": "エースバーン",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "ほのお"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 26,
     "id": "baxcalibur",
     "en": "Baxcalibur",
     "name": "セグレイブ",
@@ -511,17 +495,33 @@
     ]
    },
    {
-    "rank": 27,
-    "id": "greninjabond",
-    "en": "Greninja-Bond",
-    "name": "ゲッコウガ(Bond)",
+    "rank": 26,
+    "id": "cinderace",
+    "en": "Cinderace",
+    "name": "エースバーン",
     "forms": [
      {
       "key": "base",
       "label": null,
       "types": [
-       "みず",
-       "あく"
+       "ほのお"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 27,
+    "id": "dondozo",
+    "en": "Dondozo",
+    "name": "ヘイラッシャ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "みず"
       ],
       "rate": null,
       "default": true
@@ -655,6 +655,23 @@
    },
    {
     "rank": 35,
+    "id": "umbreon",
+    "en": "Umbreon",
+    "name": "ブラッキー",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "あく"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 36,
     "id": "meganium",
     "en": "Meganium",
     "name": "メガニウム",
@@ -676,23 +693,6 @@
        "フェアリー"
       ],
       "rate": 99.8,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 36,
-    "id": "umbreon",
-    "en": "Umbreon",
-    "name": "ブラッキー",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "あく"
-      ],
-      "rate": null,
       "default": true
      }
     ]
@@ -735,24 +735,6 @@
    },
    {
     "rank": 39,
-    "id": "scizor",
-    "en": "Scizor",
-    "name": "ハッサム",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "むし",
-       "はがね"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 40,
     "id": "milotic",
     "en": "Milotic",
     "name": "ミロカロス",
@@ -769,7 +751,7 @@
     ]
    },
    {
-    "rank": 41,
+    "rank": 40,
     "id": "swampert",
     "en": "Swampert",
     "name": "ラグラージ",
@@ -780,6 +762,24 @@
       "types": [
        "みず",
        "じめん"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 41,
+    "id": "scizor",
+    "en": "Scizor",
+    "name": "ハッサム",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "むし",
+       "はがね"
       ],
       "rate": null,
       "default": true
@@ -806,24 +806,6 @@
    },
    {
     "rank": 43,
-    "id": "goodrahisui",
-    "en": "Goodra-Hisui",
-    "name": "ヒスイヌメルゴン",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "はがね",
-       "ドラゴン"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 44,
     "id": "sneasler",
     "en": "Sneasler",
     "name": "オオニューラ",
@@ -834,6 +816,24 @@
       "types": [
        "かくとう",
        "どく"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 44,
+    "id": "goodrahisui",
+    "en": "Goodra-Hisui",
+    "name": "ヒスイヌメルゴン",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "はがね",
+       "ドラゴン"
       ],
       "rate": null,
       "default": true
@@ -852,7 +852,7 @@
       "types": [
        "フェアリー"
       ],
-      "rate": 16.0,
+      "rate": 16.1,
       "default": false
      },
      {
@@ -862,7 +862,7 @@
        "フェアリー",
        "ひこう"
       ],
-      "rate": 84.0,
+      "rate": 83.9,
       "default": true
      }
     ]
@@ -1140,7 +1140,7 @@
        "ドラゴン",
        "じめん"
       ],
-      "rate": 71.7,
+      "rate": 71.8,
       "default": true
      },
      {
@@ -1149,7 +1149,7 @@
       "types": [
        "ドラゴン"
       ],
-      "rate": 28.3,
+      "rate": 28.2,
       "default": false
      }
     ]
@@ -1284,7 +1284,7 @@
        "ノーマル",
        "ひこう"
       ],
-      "rate": 5.7,
+      "rate": 5.9,
       "default": false
      },
      {
@@ -1294,7 +1294,7 @@
        "かくとう",
        "ひこう"
       ],
-      "rate": 94.3,
+      "rate": 94.1,
       "default": true
      }
     ]
@@ -1472,23 +1472,6 @@
    },
    {
     "rank": 27,
-    "id": "sylveon",
-    "en": "Sylveon",
-    "name": "ニンフィア",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "フェアリー"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 28,
     "id": "sinistcha",
     "en": "Sinistcha",
     "name": "ヤバソチャ",
@@ -1499,6 +1482,23 @@
       "types": [
        "くさ",
        "ゴースト"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 28,
+    "id": "sylveon",
+    "en": "Sylveon",
+    "name": "ニンフィア",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "フェアリー"
       ],
       "rate": null,
       "default": true
@@ -1560,6 +1560,23 @@
    },
    {
     "rank": 32,
+    "id": "milotic",
+    "en": "Milotic",
+    "name": "ミロカロス",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "みず"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 33,
     "id": "latias",
     "en": "Latias",
     "name": "ラティアス",
@@ -1570,23 +1587,6 @@
       "types": [
        "ドラゴン",
        "エスパー"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 33,
-    "id": "milotic",
-    "en": "Milotic",
-    "name": "ミロカロス",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "みず"
       ],
       "rate": null,
       "default": true
@@ -1721,6 +1721,23 @@
    },
    {
     "rank": 41,
+    "id": "regice",
+    "en": "Regice",
+    "name": "レジアイス",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "こおり"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 42,
     "id": "talonflame",
     "en": "Talonflame",
     "name": "ファイアロー",
@@ -1731,23 +1748,6 @@
       "types": [
        "ほのお",
        "ひこう"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 42,
-    "id": "regice",
-    "en": "Regice",
-    "name": "レジアイス",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "こおり"
       ],
       "rate": null,
       "default": true
