@@ -1,6 +1,6 @@
 {
  "season": "M9",
- "dataDate": "22/12/2026",
+ "dataDate": "23/12/2026",
  "source": {
   "ranking": "https://championsbattledata.com/",
   "names": "https://pokeapi.co/"
@@ -415,23 +415,6 @@
    },
    {
     "rank": 22,
-    "id": "regieleki",
-    "en": "Regieleki",
-    "name": "レジエレキ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "でんき"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 23,
     "id": "gyarados",
     "en": "Gyarados",
     "name": "ギャラドス",
@@ -455,6 +438,23 @@
       ],
       "rate": 42.0,
       "default": false
+     }
+    ]
+   },
+   {
+    "rank": 23,
+    "id": "regieleki",
+    "en": "Regieleki",
+    "name": "レジエレキ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "でんき"
+      ],
+      "rate": null,
+      "default": true
      }
     ]
    },
@@ -1355,24 +1355,6 @@
    },
    {
     "rank": 21,
-    "id": "ninetalesalola",
-    "en": "Ninetales-Alola",
-    "name": "アローラキュウコン",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "こおり",
-       "フェアリー"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 22,
     "id": "archaludon",
     "en": "Archaludon",
     "name": "ブリジュラス",
@@ -1383,6 +1365,24 @@
       "types": [
        "はがね",
        "ドラゴン"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 22,
+    "id": "ninetalesalola",
+    "en": "Ninetales-Alola",
+    "name": "アローラキュウコン",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "こおり",
+       "フェアリー"
       ],
       "rate": null,
       "default": true
@@ -1792,24 +1792,6 @@
    },
    {
     "rank": 45,
-    "id": "terrakion",
-    "en": "Terrakion",
-    "name": "テラキオン",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "いわ",
-       "かくとう"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 46,
     "id": "dragapult",
     "en": "Dragapult",
     "name": "ドラパルト",
@@ -1820,6 +1802,24 @@
       "types": [
        "ドラゴン",
        "ゴースト"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 46,
+    "id": "terrakion",
+    "en": "Terrakion",
+    "name": "テラキオン",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "いわ",
+       "かくとう"
       ],
       "rate": null,
       "default": true
