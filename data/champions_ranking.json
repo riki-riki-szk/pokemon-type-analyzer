@@ -426,7 +426,7 @@
        "みず",
        "ひこう"
       ],
-      "rate": 58.3,
+      "rate": 58.4,
       "default": true
      },
      {
@@ -436,7 +436,7 @@
        "みず",
        "あく"
       ],
-      "rate": 41.7,
+      "rate": 41.6,
       "default": false
      }
     ]
@@ -1129,6 +1129,23 @@
    },
    {
     "rank": 10,
+    "id": "raichu",
+    "en": "Raichu",
+    "name": "ライチュウ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "でんき"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 11,
     "id": "garchomp",
     "en": "Garchomp",
     "name": "ガブリアス",
@@ -1151,23 +1168,6 @@
       ],
       "rate": 27.8,
       "default": false
-     }
-    ]
-   },
-   {
-    "rank": 11,
-    "id": "raichu",
-    "en": "Raichu",
-    "name": "ライチュウ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "でんき"
-      ],
-      "rate": null,
-      "default": true
      }
     ]
    },
@@ -1337,24 +1337,6 @@
    },
    {
     "rank": 20,
-    "id": "gholdengo",
-    "en": "Gholdengo",
-    "name": "サーフゴー",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "はがね",
-       "ゴースト"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 21,
     "id": "archaludon",
     "en": "Archaludon",
     "name": "ブリジュラス",
@@ -1365,6 +1347,24 @@
       "types": [
        "はがね",
        "ドラゴン"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 21,
+    "id": "gholdengo",
+    "en": "Gholdengo",
+    "name": "サーフゴー",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "はがね",
+       "ゴースト"
       ],
       "rate": null,
       "default": true
@@ -1720,6 +1720,24 @@
    },
    {
     "rank": 41,
+    "id": "dragapult",
+    "en": "Dragapult",
+    "name": "ドラパルト",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "ドラゴン",
+       "ゴースト"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 42,
     "id": "talonflame",
     "en": "Talonflame",
     "name": "ファイアロー",
@@ -1737,7 +1755,7 @@
     ]
    },
    {
-    "rank": 42,
+    "rank": 43,
     "id": "sableye",
     "en": "Sableye",
     "name": "ヤミラミ",
@@ -1747,24 +1765,6 @@
       "label": null,
       "types": [
        "あく",
-       "ゴースト"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 43,
-    "id": "dragapult",
-    "en": "Dragapult",
-    "name": "ドラパルト",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "ドラゴン",
        "ゴースト"
       ],
       "rate": null,
