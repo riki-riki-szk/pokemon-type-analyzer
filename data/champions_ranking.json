@@ -1,6 +1,6 @@
 {
  "season": "M9",
- "dataDate": "24/12/2026",
+ "dataDate": "25/12/2026",
  "source": {
   "ranking": "https://championsbattledata.com/",
   "names": "https://pokeapi.co/"
@@ -39,7 +39,7 @@
        "ドラゴン",
        "じめん"
       ],
-      "rate": 67.9,
+      "rate": 68.0,
       "default": true
      },
      {
@@ -48,7 +48,7 @@
       "types": [
        "ドラゴン"
       ],
-      "rate": 32.1,
+      "rate": 32.0,
       "default": false
      }
     ]
@@ -66,7 +66,7 @@
        "むし",
        "みず"
       ],
-      "rate": 1.4,
+      "rate": 1.5,
       "default": false
      },
      {
@@ -76,31 +76,13 @@
        "むし",
        "はがね"
       ],
-      "rate": 98.6,
+      "rate": 98.5,
       "default": true
      }
     ]
    },
    {
     "rank": 4,
-    "id": "heatran",
-    "en": "Heatran",
-    "name": "ヒードラン",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "ほのお",
-       "はがね"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 5,
     "id": "salamence",
     "en": "Salamence",
     "name": "ボーマンダ",
@@ -111,6 +93,24 @@
       "types": [
        "ドラゴン",
        "ひこう"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 5,
+    "id": "heatran",
+    "en": "Heatran",
+    "name": "ヒードラン",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "ほのお",
+       "はがね"
       ],
       "rate": null,
       "default": true
@@ -173,6 +173,23 @@
    },
    {
     "rank": 9,
+    "id": "hippowdon",
+    "en": "Hippowdon",
+    "name": "カバルドン",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "じめん"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 10,
     "id": "latios",
     "en": "Latios",
     "name": "ラティオス",
@@ -183,23 +200,6 @@
       "types": [
        "ドラゴン",
        "エスパー"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 10,
-    "id": "hippowdon",
-    "en": "Hippowdon",
-    "name": "カバルドン",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "じめん"
       ],
       "rate": null,
       "default": true
@@ -426,7 +426,7 @@
        "みず",
        "ひこう"
       ],
-      "rate": 58.4,
+      "rate": 58.7,
       "default": true
      },
      {
@@ -436,7 +436,7 @@
        "みず",
        "あく"
       ],
-      "rate": 41.6,
+      "rate": 41.3,
       "default": false
      }
     ]
@@ -566,24 +566,6 @@
    },
    {
     "rank": 30,
-    "id": "blaziken",
-    "en": "Blaziken",
-    "name": "バシャーモ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "ほのお",
-       "かくとう"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 31,
     "id": "rotomheat",
     "en": "Rotom-Heat",
     "name": "ヒートロトム",
@@ -594,6 +576,24 @@
       "types": [
        "でんき",
        "ほのお"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 31,
+    "id": "blaziken",
+    "en": "Blaziken",
+    "name": "バシャーモ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "ほのお",
+       "かくとう"
       ],
       "rate": null,
       "default": true
@@ -717,24 +717,6 @@
    },
    {
     "rank": 38,
-    "id": "kingambit",
-    "en": "Kingambit",
-    "name": "ドドゲザン",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "あく",
-       "はがね"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 39,
     "id": "swampert",
     "en": "Swampert",
     "name": "ラグラージ",
@@ -745,6 +727,24 @@
       "types": [
        "みず",
        "じめん"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 39,
+    "id": "kingambit",
+    "en": "Kingambit",
+    "name": "ドドゲザン",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "あく",
+       "はがね"
       ],
       "rate": null,
       "default": true
@@ -852,7 +852,7 @@
       "types": [
        "フェアリー"
       ],
-      "rate": 16.2,
+      "rate": 16.3,
       "default": false
      },
      {
@@ -862,7 +862,7 @@
        "フェアリー",
        "ひこう"
       ],
-      "rate": 83.8,
+      "rate": 83.7,
       "default": true
      }
     ]
@@ -897,24 +897,6 @@
    },
    {
     "rank": 47,
-    "id": "indeedee",
-    "en": "Indeedee",
-    "name": "イエッサン",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "エスパー",
-       "ノーマル"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 48,
     "id": "ceruledge",
     "en": "Ceruledge",
     "name": "ソウブレイズ",
@@ -925,6 +907,24 @@
       "types": [
        "ほのお",
        "ゴースト"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 48,
+    "id": "indeedee",
+    "en": "Indeedee",
+    "name": "イエッサン",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "エスパー",
+       "ノーマル"
       ],
       "rate": null,
       "default": true
@@ -1076,23 +1076,6 @@
    },
    {
     "rank": 7,
-    "id": "regieleki",
-    "en": "Regieleki",
-    "name": "レジエレキ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "でんき"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 8,
     "id": "incineroar",
     "en": "Incineroar",
     "name": "ガオガエン",
@@ -1103,6 +1086,23 @@
       "types": [
        "ほのお",
        "あく"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 8,
+    "id": "regieleki",
+    "en": "Regieleki",
+    "name": "レジエレキ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "でんき"
       ],
       "rate": null,
       "default": true
@@ -1129,6 +1129,33 @@
    },
    {
     "rank": 10,
+    "id": "garchomp",
+    "en": "Garchomp",
+    "name": "ガブリアス",
+    "forms": [
+     {
+      "key": "base",
+      "label": "通常",
+      "types": [
+       "ドラゴン",
+       "じめん"
+      ],
+      "rate": 72.3,
+      "default": true
+     },
+     {
+      "key": "megaz",
+      "label": "メガZ",
+      "types": [
+       "ドラゴン"
+      ],
+      "rate": 27.7,
+      "default": false
+     }
+    ]
+   },
+   {
+    "rank": 11,
     "id": "raichu",
     "en": "Raichu",
     "name": "ライチュウ",
@@ -1141,33 +1168,6 @@
       ],
       "rate": null,
       "default": true
-     }
-    ]
-   },
-   {
-    "rank": 11,
-    "id": "garchomp",
-    "en": "Garchomp",
-    "name": "ガブリアス",
-    "forms": [
-     {
-      "key": "base",
-      "label": "通常",
-      "types": [
-       "ドラゴン",
-       "じめん"
-      ],
-      "rate": 72.2,
-      "default": true
-     },
-     {
-      "key": "megaz",
-      "label": "メガZ",
-      "types": [
-       "ドラゴン"
-      ],
-      "rate": 27.8,
-      "default": false
      }
     ]
    },
@@ -1284,7 +1284,7 @@
        "ノーマル",
        "ひこう"
       ],
-      "rate": 6.1,
+      "rate": 6.2,
       "default": false
      },
      {
@@ -1294,7 +1294,7 @@
        "かくとう",
        "ひこう"
       ],
-      "rate": 93.9,
+      "rate": 93.8,
       "default": true
      }
     ]
@@ -1401,24 +1401,6 @@
    },
    {
     "rank": 23,
-    "id": "ninetalesalola",
-    "en": "Ninetales-Alola",
-    "name": "アローラキュウコン",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "こおり",
-       "フェアリー"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 24,
     "id": "tyranitar",
     "en": "Tyranitar",
     "name": "バンギラス",
@@ -1429,6 +1411,24 @@
       "types": [
        "いわ",
        "あく"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 24,
+    "id": "ninetalesalola",
+    "en": "Ninetales-Alola",
+    "name": "アローラキュウコン",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "こおり",
+       "フェアリー"
       ],
       "rate": null,
       "default": true
@@ -1542,15 +1542,14 @@
    },
    {
     "rank": 31,
-    "id": "tatsugiri",
-    "en": "Tatsugiri",
-    "name": "シャリタツ",
+    "id": "milotic",
+    "en": "Milotic",
+    "name": "ミロカロス",
     "forms": [
      {
       "key": "base",
       "label": null,
       "types": [
-       "ドラゴン",
        "みず"
       ],
       "rate": null,
@@ -1560,14 +1559,15 @@
    },
    {
     "rank": 32,
-    "id": "milotic",
-    "en": "Milotic",
-    "name": "ミロカロス",
+    "id": "tatsugiri",
+    "en": "Tatsugiri",
+    "name": "シャリタツ",
     "forms": [
      {
       "key": "base",
       "label": null,
       "types": [
+       "ドラゴン",
        "みず"
       ],
       "rate": null,
@@ -1703,23 +1703,6 @@
    },
    {
     "rank": 40,
-    "id": "regice",
-    "en": "Regice",
-    "name": "レジアイス",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "こおり"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 41,
     "id": "dragapult",
     "en": "Dragapult",
     "name": "ドラパルト",
@@ -1737,17 +1720,16 @@
     ]
    },
    {
-    "rank": 42,
-    "id": "talonflame",
-    "en": "Talonflame",
-    "name": "ファイアロー",
+    "rank": 41,
+    "id": "regice",
+    "en": "Regice",
+    "name": "レジアイス",
     "forms": [
      {
       "key": "base",
       "label": null,
       "types": [
-       "ほのお",
-       "ひこう"
+       "こおり"
       ],
       "rate": null,
       "default": true
@@ -1755,7 +1737,7 @@
     ]
    },
    {
-    "rank": 43,
+    "rank": 42,
     "id": "sableye",
     "en": "Sableye",
     "name": "ヤミラミ",
@@ -1766,6 +1748,24 @@
       "types": [
        "あく",
        "ゴースト"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 43,
+    "id": "talonflame",
+    "en": "Talonflame",
+    "name": "ファイアロー",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "ほのお",
+       "ひこう"
       ],
       "rate": null,
       "default": true
