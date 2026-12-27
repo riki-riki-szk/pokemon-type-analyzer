@@ -1,6 +1,6 @@
 {
  "season": "M9",
- "dataDate": "26/12/2026",
+ "dataDate": "27/12/2026",
  "source": {
   "ranking": "https://championsbattledata.com/",
   "names": "https://pokeapi.co/"
@@ -39,7 +39,7 @@
        "ドラゴン",
        "じめん"
       ],
-      "rate": 68.1,
+      "rate": 68.2,
       "default": true
      },
      {
@@ -48,7 +48,7 @@
       "types": [
        "ドラゴン"
       ],
-      "rate": 31.9,
+      "rate": 31.8,
       "default": false
      }
     ]
@@ -208,23 +208,6 @@
    },
    {
     "rank": 11,
-    "id": "rillaboom",
-    "en": "Rillaboom",
-    "name": "ゴリランダー",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "くさ"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 12,
     "id": "mimikyu",
     "en": "Mimikyu",
     "name": "ミミッキュ",
@@ -235,6 +218,23 @@
       "types": [
        "ゴースト",
        "フェアリー"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 12,
+    "id": "rillaboom",
+    "en": "Rillaboom",
+    "name": "ゴリランダー",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "くさ"
       ],
       "rate": null,
       "default": true
@@ -308,7 +308,7 @@
        "ほのお",
        "ひこう"
       ],
-      "rate": 64.1,
+      "rate": 64.2,
       "default": true
      },
      {
@@ -318,7 +318,7 @@
        "ほのお",
        "ドラゴン"
       ],
-      "rate": 35.9,
+      "rate": 35.8,
       "default": false
      }
     ]
@@ -379,24 +379,6 @@
    },
    {
     "rank": 20,
-    "id": "gliscor",
-    "en": "Gliscor",
-    "name": "グライオン",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "じめん",
-       "ひこう"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 21,
     "id": "gholdengo",
     "en": "Gholdengo",
     "name": "サーフゴー",
@@ -407,6 +389,24 @@
       "types": [
        "はがね",
        "ゴースト"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 21,
+    "id": "gliscor",
+    "en": "Gliscor",
+    "name": "グライオン",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "じめん",
+       "ひこう"
       ],
       "rate": null,
       "default": true
@@ -426,7 +426,7 @@
        "みず",
        "ひこう"
       ],
-      "rate": 59.0,
+      "rate": 59.1,
       "default": true
      },
      {
@@ -436,7 +436,7 @@
        "みず",
        "あく"
       ],
-      "rate": 41.0,
+      "rate": 40.9,
       "default": false
      }
     ]
@@ -478,6 +478,23 @@
    },
    {
     "rank": 25,
+    "id": "cinderace",
+    "en": "Cinderace",
+    "name": "エースバーン",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "ほのお"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 26,
     "id": "baxcalibur",
     "en": "Baxcalibur",
     "name": "セグレイブ",
@@ -488,23 +505,6 @@
       "types": [
        "ドラゴン",
        "こおり"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 26,
-    "id": "cinderace",
-    "en": "Cinderace",
-    "name": "エースバーン",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "ほのお"
       ],
       "rate": null,
       "default": true
@@ -897,24 +897,6 @@
    },
    {
     "rank": 47,
-    "id": "ceruledge",
-    "en": "Ceruledge",
-    "name": "ソウブレイズ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "ほのお",
-       "ゴースト"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 48,
     "id": "indeedee",
     "en": "Indeedee",
     "name": "イエッサン",
@@ -925,6 +907,24 @@
       "types": [
        "エスパー",
        "ノーマル"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 48,
+    "id": "ceruledge",
+    "en": "Ceruledge",
+    "name": "ソウブレイズ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "ほのお",
+       "ゴースト"
       ],
       "rate": null,
       "default": true
@@ -1140,7 +1140,7 @@
        "ドラゴン",
        "じめん"
       ],
-      "rate": 72.3,
+      "rate": 72.4,
       "default": true
      },
      {
@@ -1149,7 +1149,7 @@
       "types": [
        "ドラゴン"
       ],
-      "rate": 27.7,
+      "rate": 27.6,
       "default": false
      }
     ]
@@ -1184,7 +1184,7 @@
        "ほのお",
        "ひこう"
       ],
-      "rate": 96.5,
+      "rate": 96.4,
       "default": true
      },
      {
@@ -1194,7 +1194,7 @@
        "ほのお",
        "ドラゴン"
       ],
-      "rate": 3.5,
+      "rate": 3.6,
       "default": false
      }
     ]
@@ -1284,7 +1284,7 @@
        "ノーマル",
        "ひこう"
       ],
-      "rate": 6.2,
+      "rate": 6.3,
       "default": false
      },
      {
@@ -1294,7 +1294,7 @@
        "かくとう",
        "ひこう"
       ],
-      "rate": 93.8,
+      "rate": 93.7,
       "default": true
      }
     ]
@@ -1756,24 +1756,6 @@
    },
    {
     "rank": 43,
-    "id": "talonflame",
-    "en": "Talonflame",
-    "name": "ファイアロー",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "ほのお",
-       "ひこう"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 44,
     "id": "venusaur",
     "en": "Venusaur",
     "name": "フシギバナ",
@@ -1784,6 +1766,24 @@
       "types": [
        "くさ",
        "どく"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 44,
+    "id": "talonflame",
+    "en": "Talonflame",
+    "name": "ファイアロー",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "ほのお",
+       "ひこう"
       ],
       "rate": null,
       "default": true
@@ -1846,15 +1846,14 @@
    },
    {
     "rank": 48,
-    "id": "volcarona",
-    "en": "Volcarona",
-    "name": "ウルガモス",
+    "id": "torkoal",
+    "en": "Torkoal",
+    "name": "コータス",
     "forms": [
      {
       "key": "base",
       "label": null,
       "types": [
-       "むし",
        "ほのお"
       ],
       "rate": null,
@@ -1864,14 +1863,15 @@
    },
    {
     "rank": 49,
-    "id": "torkoal",
-    "en": "Torkoal",
-    "name": "コータス",
+    "id": "volcarona",
+    "en": "Volcarona",
+    "name": "ウルガモス",
     "forms": [
      {
       "key": "base",
       "label": null,
       "types": [
+       "むし",
        "ほのお"
       ],
       "rate": null,
