@@ -1,6 +1,6 @@
 {
  "season": "M9",
- "dataDate": "27/12/2026",
+ "dataDate": "28/12/2026",
  "source": {
   "ranking": "https://championsbattledata.com/",
   "names": "https://pokeapi.co/"
@@ -426,7 +426,7 @@
        "みず",
        "ひこう"
       ],
-      "rate": 59.1,
+      "rate": 59.2,
       "default": true
      },
      {
@@ -436,7 +436,7 @@
        "みず",
        "あく"
       ],
-      "rate": 40.9,
+      "rate": 40.8,
       "default": false
      }
     ]
@@ -842,33 +842,6 @@
    },
    {
     "rank": 45,
-    "id": "clefable",
-    "en": "Clefable",
-    "name": "ピクシー",
-    "forms": [
-     {
-      "key": "base",
-      "label": "通常",
-      "types": [
-       "フェアリー"
-      ],
-      "rate": 16.3,
-      "default": false
-     },
-     {
-      "key": "mega",
-      "label": "メガ",
-      "types": [
-       "フェアリー",
-       "ひこう"
-      ],
-      "rate": 83.7,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 46,
     "id": "staraptor",
     "en": "Staraptor",
     "name": "ムクホーク",
@@ -891,6 +864,33 @@
        "ひこう"
       ],
       "rate": 88.4,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 46,
+    "id": "clefable",
+    "en": "Clefable",
+    "name": "ピクシー",
+    "forms": [
+     {
+      "key": "base",
+      "label": "通常",
+      "types": [
+       "フェアリー"
+      ],
+      "rate": 16.4,
+      "default": false
+     },
+     {
+      "key": "mega",
+      "label": "メガ",
+      "types": [
+       "フェアリー",
+       "ひこう"
+      ],
+      "rate": 83.6,
       "default": true
      }
     ]
@@ -1112,6 +1112,33 @@
    },
    {
     "rank": 9,
+    "id": "garchomp",
+    "en": "Garchomp",
+    "name": "ガブリアス",
+    "forms": [
+     {
+      "key": "base",
+      "label": "通常",
+      "types": [
+       "ドラゴン",
+       "じめん"
+      ],
+      "rate": 72.3,
+      "default": true
+     },
+     {
+      "key": "megaz",
+      "label": "メガZ",
+      "types": [
+       "ドラゴン"
+      ],
+      "rate": 27.7,
+      "default": false
+     }
+    ]
+   },
+   {
+    "rank": 10,
     "id": "regieleki",
     "en": "Regieleki",
     "name": "レジエレキ",
@@ -1124,33 +1151,6 @@
       ],
       "rate": null,
       "default": true
-     }
-    ]
-   },
-   {
-    "rank": 10,
-    "id": "garchomp",
-    "en": "Garchomp",
-    "name": "ガブリアス",
-    "forms": [
-     {
-      "key": "base",
-      "label": "通常",
-      "types": [
-       "ドラゴン",
-       "じめん"
-      ],
-      "rate": 72.4,
-      "default": true
-     },
-     {
-      "key": "megaz",
-      "label": "メガZ",
-      "types": [
-       "ドラゴン"
-      ],
-      "rate": 27.6,
-      "default": false
      }
     ]
    },
@@ -1219,24 +1219,6 @@
    },
    {
     "rank": 14,
-    "id": "froslass",
-    "en": "Froslass",
-    "name": "ユキメノコ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "こおり",
-       "ゴースト"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 15,
     "id": "farigiraf",
     "en": "Farigiraf",
     "name": "リキキリン",
@@ -1247,6 +1229,24 @@
       "types": [
        "ノーマル",
        "エスパー"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 15,
+    "id": "froslass",
+    "en": "Froslass",
+    "name": "ユキメノコ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "こおり",
+       "ゴースト"
       ],
       "rate": null,
       "default": true
@@ -1792,24 +1792,6 @@
    },
    {
     "rank": 45,
-    "id": "camerupt",
-    "en": "Camerupt",
-    "name": "バクーダ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "ほのお",
-       "じめん"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 46,
     "id": "swampert",
     "en": "Swampert",
     "name": "ラグラージ",
@@ -1819,6 +1801,24 @@
       "label": null,
       "types": [
        "みず",
+       "じめん"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 46,
+    "id": "camerupt",
+    "en": "Camerupt",
+    "name": "バクーダ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "ほのお",
        "じめん"
       ],
       "rate": null,
