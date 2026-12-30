@@ -1,6 +1,6 @@
 {
  "season": "M9",
- "dataDate": "29/12/2026",
+ "dataDate": "30/12/2026",
  "source": {
   "ranking": "https://championsbattledata.com/",
   "names": "https://pokeapi.co/"
@@ -1076,24 +1076,6 @@
    },
    {
     "rank": 7,
-    "id": "incineroar",
-    "en": "Incineroar",
-    "name": "ガオガエン",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "ほのお",
-       "あく"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 8,
     "id": "basculegion",
     "en": "Basculegion",
     "name": "イダイトウ",
@@ -1104,6 +1086,24 @@
       "types": [
        "みず",
        "ゴースト"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 8,
+    "id": "incineroar",
+    "en": "Incineroar",
+    "name": "ガオガエン",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "ほのお",
+       "あく"
       ],
       "rate": null,
       "default": true
@@ -1383,24 +1383,6 @@
    },
    {
     "rank": 22,
-    "id": "gholdengo",
-    "en": "Gholdengo",
-    "name": "サーフゴー",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "はがね",
-       "ゴースト"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 23,
     "id": "tyranitar",
     "en": "Tyranitar",
     "name": "バンギラス",
@@ -1411,6 +1393,24 @@
       "types": [
        "いわ",
        "あく"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 23,
+    "id": "gholdengo",
+    "en": "Gholdengo",
+    "name": "サーフゴー",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "はがね",
+       "ゴースト"
       ],
       "rate": null,
       "default": true
@@ -1881,16 +1881,16 @@
    },
    {
     "rank": 50,
-    "id": "annihilape",
-    "en": "Annihilape",
-    "name": "コノヨザル",
+    "id": "dragonite",
+    "en": "Dragonite",
+    "name": "カイリュー",
     "forms": [
      {
       "key": "base",
       "label": null,
       "types": [
-       "かくとう",
-       "ゴースト"
+       "ドラゴン",
+       "ひこう"
       ],
       "rate": null,
       "default": true
