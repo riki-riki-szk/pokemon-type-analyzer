@@ -1,6 +1,6 @@
 {
  "season": "M9",
- "dataDate": "31/12/2026",
+ "dataDate": "01/01/2027",
  "source": {
   "ranking": "https://championsbattledata.com/",
   "names": "https://pokeapi.co/"
@@ -66,7 +66,7 @@
        "むし",
        "みず"
       ],
-      "rate": 1.5,
+      "rate": 1.6,
       "default": false
      },
      {
@@ -76,7 +76,7 @@
        "むし",
        "はがね"
       ],
-      "rate": 98.5,
+      "rate": 98.4,
       "default": true
      }
     ]
@@ -372,7 +372,7 @@
        "みず",
        "ひこう"
       ],
-      "rate": 60.2,
+      "rate": 60.4,
       "default": true
      },
      {
@@ -382,7 +382,7 @@
        "みず",
        "あく"
       ],
-      "rate": 39.8,
+      "rate": 39.6,
       "default": false
      }
     ]
@@ -862,7 +862,7 @@
       "types": [
        "フェアリー"
       ],
-      "rate": 16.5,
+      "rate": 16.6,
       "default": false
      },
      {
@@ -872,7 +872,7 @@
        "フェアリー",
        "ひこう"
       ],
-      "rate": 83.5,
+      "rate": 83.4,
       "default": true
      }
     ]
@@ -933,9 +933,9 @@
    },
    {
     "rank": 49,
-    "id": "ceruledge",
-    "en": "Ceruledge",
-    "name": "ソウブレイズ",
+    "id": "skeledirge",
+    "en": "Skeledirge",
+    "name": "ラウドボーン",
     "forms": [
      {
       "key": "base",
@@ -951,9 +951,9 @@
    },
    {
     "rank": 50,
-    "id": "skeledirge",
-    "en": "Skeledirge",
-    "name": "ラウドボーン",
+    "id": "ceruledge",
+    "en": "Ceruledge",
+    "name": "ソウブレイズ",
     "forms": [
      {
       "key": "base",
@@ -1078,23 +1078,6 @@
    },
    {
     "rank": 7,
-    "id": "regidrago",
-    "en": "Regidrago",
-    "name": "レジドラゴ",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "ドラゴン"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 8,
     "id": "incineroar",
     "en": "Incineroar",
     "name": "ガオガエン",
@@ -1105,6 +1088,23 @@
       "types": [
        "ほのお",
        "あく"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 8,
+    "id": "regidrago",
+    "en": "Regidrago",
+    "name": "レジドラゴ",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "ドラゴン"
       ],
       "rate": null,
       "default": true
@@ -1124,7 +1124,7 @@
        "ドラゴン",
        "じめん"
       ],
-      "rate": 72.4,
+      "rate": 72.5,
       "default": true
      },
      {
@@ -1133,7 +1133,7 @@
       "types": [
        "ドラゴン"
       ],
-      "rate": 27.6,
+      "rate": 27.5,
       "default": false
      }
     ]
@@ -1438,24 +1438,6 @@
    },
    {
     "rank": 25,
-    "id": "ninetalesalola",
-    "en": "Ninetales-Alola",
-    "name": "アローラキュウコン",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "こおり",
-       "フェアリー"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 26,
     "id": "sinistcha",
     "en": "Sinistcha",
     "name": "ヤバソチャ",
@@ -1466,6 +1448,24 @@
       "types": [
        "くさ",
        "ゴースト"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 26,
+    "id": "ninetalesalola",
+    "en": "Ninetales-Alola",
+    "name": "アローラキュウコン",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "こおり",
+       "フェアリー"
       ],
       "rate": null,
       "default": true
@@ -1650,6 +1650,24 @@
    },
    {
     "rank": 37,
+    "id": "dragapult",
+    "en": "Dragapult",
+    "name": "ドラパルト",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "ドラゴン",
+       "ゴースト"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 38,
     "id": "gengar",
     "en": "Gengar",
     "name": "ゲンガー",
@@ -1667,7 +1685,7 @@
     ]
    },
    {
-    "rank": 38,
+    "rank": 39,
     "id": "latios",
     "en": "Latios",
     "name": "ラティオス",
@@ -1678,24 +1696,6 @@
       "types": [
        "ドラゴン",
        "エスパー"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 39,
-    "id": "dragapult",
-    "en": "Dragapult",
-    "name": "ドラパルト",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "ドラゴン",
-       "ゴースト"
       ],
       "rate": null,
       "default": true
@@ -1846,16 +1846,16 @@
    },
    {
     "rank": 48,
-    "id": "camerupt",
-    "en": "Camerupt",
-    "name": "バクーダ",
+    "id": "dragonite",
+    "en": "Dragonite",
+    "name": "カイリュー",
     "forms": [
      {
       "key": "base",
       "label": null,
       "types": [
-       "ほのお",
-       "じめん"
+       "ドラゴン",
+       "ひこう"
       ],
       "rate": null,
       "default": true
@@ -1882,16 +1882,16 @@
    },
    {
     "rank": 50,
-    "id": "dragonite",
-    "en": "Dragonite",
-    "name": "カイリュー",
+    "id": "camerupt",
+    "en": "Camerupt",
+    "name": "バクーダ",
     "forms": [
      {
       "key": "base",
       "label": null,
       "types": [
-       "ドラゴン",
-       "ひこう"
+       "ほのお",
+       "じめん"
       ],
       "rate": null,
       "default": true
