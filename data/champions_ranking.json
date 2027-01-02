@@ -1,6 +1,6 @@
 {
  "season": "M9",
- "dataDate": "01/01/2027",
+ "dataDate": "02/01/2027",
  "source": {
   "ranking": "https://championsbattledata.com/",
   "names": "https://pokeapi.co/"
@@ -1006,24 +1006,6 @@
    },
    {
     "rank": 3,
-    "id": "heatran",
-    "en": "Heatran",
-    "name": "ヒードラン",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "ほのお",
-       "はがね"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 4,
     "id": "whimsicott",
     "en": "Whimsicott",
     "name": "エルフーン",
@@ -1034,6 +1016,24 @@
       "types": [
        "くさ",
        "フェアリー"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 4,
+    "id": "heatran",
+    "en": "Heatran",
+    "name": "ヒードラン",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "ほのお",
+       "はがね"
       ],
       "rate": null,
       "default": true
@@ -1185,7 +1185,7 @@
        "ほのお",
        "ひこう"
       ],
-      "rate": 96.5,
+      "rate": 96.4,
       "default": true
      },
      {
@@ -1195,7 +1195,7 @@
        "ほのお",
        "ドラゴン"
       ],
-      "rate": 3.5,
+      "rate": 3.6,
       "default": false
      }
     ]
@@ -1632,24 +1632,6 @@
    },
    {
     "rank": 36,
-    "id": "latias",
-    "en": "Latias",
-    "name": "ラティアス",
-    "forms": [
-     {
-      "key": "base",
-      "label": null,
-      "types": [
-       "ドラゴン",
-       "エスパー"
-      ],
-      "rate": null,
-      "default": true
-     }
-    ]
-   },
-   {
-    "rank": 37,
     "id": "dragapult",
     "en": "Dragapult",
     "name": "ドラパルト",
@@ -1660,6 +1642,24 @@
       "types": [
        "ドラゴン",
        "ゴースト"
+      ],
+      "rate": null,
+      "default": true
+     }
+    ]
+   },
+   {
+    "rank": 37,
+    "id": "latias",
+    "en": "Latias",
+    "name": "ラティアス",
+    "forms": [
+     {
+      "key": "base",
+      "label": null,
+      "types": [
+       "ドラゴン",
+       "エスパー"
       ],
       "rate": null,
       "default": true
